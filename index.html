@@ -146,19 +146,26 @@
         .faq-content {
             display: grid;
             grid-template-rows: 0fr;
-            transition: grid-template-rows 0.35s ease-out;
+            opacity: 0;
+            transition: grid-template-rows 0.35s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.28s ease;
         }
         .faq-item.active .faq-content {
             grid-template-rows: 1fr;
+            opacity: 1;
         }
         .faq-inner {
+            min-height: 0;
             overflow: hidden;
         }
         .faq-icon {
             transition: transform 0.3s ease;
+            pointer-events: none;
         }
         .faq-item.active .faq-icon {
             transform: rotate(180deg);
+        }
+        .faq-trigger * {
+            pointer-events: none;
         }
 
         /* Pulso sutil para botão flutuante */
@@ -826,42 +833,113 @@
                             </span>
                             <button type="button" id="copy-msg-btn" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-white hover:bg-bordeaux-900 hover:text-white text-coffee-900 border border-linen-300 text-xs font-semibold transition-colors shadow-xs">
                                 <i data-lucide="copy" class="w-3.5 h-3.5"></i>
+                                <span>Copiar</span>
+                            </button>
+                        </div>
+                        <pre id="message-preview" class="whitespace-pre-wrap font-sans text-xs sm:text-sm text-coffee-800 bg-white/95 p-3.5 rounded-xl border border-linen-300 leading-relaxed"></pre>
+                    </div>
+
                     <!-- Botões de Envio Oficial (WhatsApp Principal, E-mail & Cópia) -->
                     <div class="space-y-3 pt-1">
-                        <div class="grid grid-cols-1 sm:grid-cols-12 gap-3">
-                            <button type="submit" id="send-whatsapp-btn" class="sm:col-span-6 bg-emerald-700 hover:bg-emerald-800 text-white font-bold py-4 px-5 rounded-xl shadow-md transition-all flex items-center justify-center gap-2.5 text-sm border border-emerald-500/40">
-                                <i data-lucide="message-circle" class="w-5 h-5 text-white"></i>
-                                <span>Enviar no WhatsApp (88) 99641-2213</span>
-                            </button>
-
-                            <button type="button" id="copy-only-btn" class="sm:col-span-3 bg-bordeaux-900 hover:bg-bordeaux-800 text-white font-semibold py-4 px-4 rounded-xl transition-all flex items-center justify-center gap-2 text-sm border border-gold-500/40">
-                                <i data-lucide="clipboard-check" class="w-4 h-4 text-gold-400"></i>
-                                <span>Copiar Mensagem</span>
-                            </button>
-
-                            <button type="button" id="send-email-btn" class="sm:col-span-3 bg-gold-500 hover:bg-gold-600 text-coffee-950 font-bold py-4 px-4 rounded-xl shadow-gold transition-all flex items-center justify-center gap-2 text-sm">
-                                <i data-lucide="mail" class="w-4 h-4"></i>
-                                <span>Enviar por E-mail</span>
-                            </button>
+            <div class="space-y-4" id="faq-accordion">
+                <!-- FAQ 1 -->
+                <div class="faq-item active letterhead-card rounded-2xl border border-gold-500/40 shadow-xs overflow-hidden transition-colors">
+                    <button type="button" aria-expanded="true" class="faq-trigger w-full px-6 py-5 text-left flex items-center justify-between gap-4 font-serif font-bold text-lg text-coffee-900 hover:text-bordeaux-900 transition-colors cursor-pointer">
+                        <span>Posso realizar minha consulta de forma 100% online em qualquer lugar do Brasil ou presencial?</span>
+                        <span class="w-8 h-8 rounded-xl bg-linen-200 border border-gold-500/40 flex items-center justify-center shrink-0">
+                            <i data-lucide="chevron-down" class="faq-icon w-5 h-5 text-bordeaux-900"></i>
+                        </span>
+                    </button>
+                    <div class="faq-content">
+                        <div class="faq-inner">
+                            <div class="px-6 pb-5 text-coffee-700 text-sm sm:text-base leading-relaxed border-t border-linen-300/70 pt-4">
+                                Sim. Realizamos atendimentos presenciais com horário agendado e também consultas <strong>100% online por videochamada ou WhatsApp</strong>, atendendo clientes em qualquer estado do Brasil com total sigilo e praticidade. Tanto os requerimentos administrativos no <em>Meu INSS</em> quanto os processos na Justiça do Trabalho são digitais.
+                            </div>
                         </div>
-
-                        <p class="text-center text-xs text-coffee-700">
-                            Atendimento direto pelo WhatsApp oficial <strong class="text-coffee-900">(88) 99641-2213</strong> ou pelo Direct <a href="https://www.instagram.com/dianasaraivaa/" target="_blank" rel="noopener noreferrer" class="text-bordeaux-900 font-semibold underline">@DianaSaraivaa</a>.
-                        </p>
                     </div>
-                </form>
+                </div>
 
-                <!-- Feedback Visual após Ação -->
-                <div id="triage-feedback" class="hidden mt-6 p-5 rounded-2xl bg-linen-200 border border-gold-500 text-coffee-900">
-                    <div class="flex items-start gap-3.5">
-                        <div class="w-10 h-10 rounded-full bg-emerald-700 text-white flex items-center justify-center shrink-0">
-                            <i data-lucide="check" class="w-5 h-5"></i>
+                <!-- FAQ 2 -->
+                <div class="faq-item letterhead-card rounded-2xl border border-gold-500/40 shadow-xs overflow-hidden transition-colors">
+                    <button type="button" aria-expanded="false" class="faq-trigger w-full px-6 py-5 text-left flex items-center justify-between gap-4 font-serif font-bold text-lg text-coffee-900 hover:text-bordeaux-900 transition-colors cursor-pointer">
+                        <span>Quais documentos são necessários para a primeira análise jurídica?</span>
+                        <span class="w-8 h-8 rounded-xl bg-linen-200 border border-gold-500/40 flex items-center justify-center shrink-0">
+                            <i data-lucide="chevron-down" class="faq-icon w-5 h-5 text-bordeaux-900"></i>
+                        </span>
+                    </button>
+                    <div class="faq-content">
+                        <div class="faq-inner">
+                            <div class="px-6 pb-5 text-coffee-700 text-sm sm:text-base leading-relaxed border-t border-linen-300/70 pt-4">
+                                Na primeira conversa, não se preocupe se ainda não tiver todos os papéis reunidos. Para <strong>Direito Trabalhista</strong>, ajudam: documento pessoal, Carteira de Trabalho (física ou digital), termo de rescisão, contracheques e comprovantes da relação de trabalho. Para <strong>Direito Previdenciário</strong>: documento pessoal, acesso ao portal <em>Meu INSS</em>, laudos médicos atualizados (em casos de incapacidade ou BPC/LOAS) e carta de indeferimento, caso já exista pedido anterior.
+                            </div>
                         </div>
-                        <div class="space-y-1">
-                            <h4 class="font-serif font-bold text-lg text-bordeaux-900">Mensagem preparada e copiada com sucesso!</h4>
-                            <p class="text-sm text-coffee-800 leading-relaxed">
-                                Redirecionamos você para o WhatsApp oficial da Dra. Diana Saraiva <strong>(88) 99641-2213</strong> com todos os dados da sua triagem já preenchidos. Caso esteja no computador sem o WhatsApp Web aberto, basta colar a mensagem copiada ou enviar para <strong>diana.saraiva@outlook.com</strong>.
-                            </p>
+                    </div>
+                </div>
+
+                <!-- FAQ 3 -->
+                <div class="faq-item letterhead-card rounded-2xl border border-gold-500/40 shadow-xs overflow-hidden transition-colors">
+                    <button type="button" aria-expanded="false" class="faq-trigger w-full px-6 py-5 text-left flex items-center justify-between gap-4 font-serif font-bold text-lg text-coffee-900 hover:text-bordeaux-900 transition-colors cursor-pointer">
+                        <span>A empresa atrasa salários ou não deposita meu FGTS. Posso pedir rescisão indireta?</span>
+                        <span class="w-8 h-8 rounded-xl bg-linen-200 border border-gold-500/40 flex items-center justify-center shrink-0">
+                            <i data-lucide="chevron-down" class="faq-icon w-5 h-5 text-bordeaux-900"></i>
+                        </span>
+                    </button>
+                    <div class="faq-content">
+                        <div class="faq-inner">
+                            <div class="px-6 pb-5 text-coffee-700 text-sm sm:text-base leading-relaxed border-t border-linen-300/70 pt-4">
+                                Sim. Quando o empregador descumpre obrigações essenciais do contrato — como atrasos recorrentes de salário, ausência de depósitos do <strong>FGTS</strong>, não pagamento de horas extras ou assédio moral — o trabalhador pode pleitear judicialmente a <strong>rescisão indireta</strong> (a chamada "justa causa do empregador"), recebendo todas as verbas rescisórias como se tivesse sido demitido sem justa causa, incluindo multa de 40% do FGTS e guias do seguro-desemprego.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FAQ 4 -->
+                <div class="faq-item letterhead-card rounded-2xl border border-gold-500/40 shadow-xs overflow-hidden transition-colors">
+                    <button type="button" aria-expanded="false" class="faq-trigger w-full px-6 py-5 text-left flex items-center justify-between gap-4 font-serif font-bold text-lg text-coffee-900 hover:text-bordeaux-900 transition-colors cursor-pointer">
+                        <span>Trabalhei sem carteira assinada ou fazendo horas extras sem receber. Tenho direitos?</span>
+                        <span class="w-8 h-8 rounded-xl bg-linen-200 border border-gold-500/40 flex items-center justify-center shrink-0">
+                            <i data-lucide="chevron-down" class="faq-icon w-5 h-5 text-bordeaux-900"></i>
+                        </span>
+                    </button>
+                    <div class="faq-content">
+                        <div class="faq-inner">
+                            <div class="px-6 pb-5 text-coffee-700 text-sm sm:text-base leading-relaxed border-t border-linen-300/70 pt-4">
+                                Sim. Na Justiça do Trabalho vale o princípio da realidade dos fatos: havendo pessoalidade, habitualidade, subordinação e salário, é possível pedir o reconhecimento do <strong>vínculo empregatício</strong> com anotação na CTPS, férias + 1/3, 13º salário, FGTS e horas extras não pagas — inclusive por meio de mensagens, transferências, escalas e testemunhas.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FAQ 5 -->
+                <div class="faq-item letterhead-card rounded-2xl border border-gold-500/40 shadow-xs overflow-hidden transition-colors">
+                    <button type="button" aria-expanded="false" class="faq-trigger w-full px-6 py-5 text-left flex items-center justify-between gap-4 font-serif font-bold text-lg text-coffee-900 hover:text-bordeaux-900 transition-colors cursor-pointer">
+                        <span>Meu benefício, aposentadoria ou BPC/LOAS foi negado pelo INSS. O que fazer?</span>
+                        <span class="w-8 h-8 rounded-xl bg-linen-200 border border-gold-500/40 flex items-center justify-center shrink-0">
+                            <i data-lucide="chevron-down" class="faq-icon w-5 h-5 text-bordeaux-900"></i>
+                        </span>
+                    </button>
+                    <div class="faq-content">
+                        <div class="faq-inner">
+                            <div class="px-6 pb-5 text-coffee-700 text-sm sm:text-base leading-relaxed border-t border-linen-300/70 pt-4">
+                                É muito comum o INSS indeferir pedidos de aposentadoria, auxílio-doença ou <strong>BPC/LOAS</strong> por falhas no extrato contributivo (CNIS), perícia médica incompleta ou cálculo incorreto de renda familiar. Realizamos uma análise técnica completa do processo administrativo para ingressar com recurso ou ação judicial, buscando a concessão do benefício e o recebimento dos valores atrasados desde o pedido inicial.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FAQ 6 -->
+                <div class="faq-item letterhead-card rounded-2xl border border-gold-500/40 shadow-xs overflow-hidden transition-colors">
+                    <button type="button" aria-expanded="false" class="faq-trigger w-full px-6 py-5 text-left flex items-center justify-between gap-4 font-serif font-bold text-lg text-coffee-900 hover:text-bordeaux-900 transition-colors cursor-pointer">
+                        <span>Qual o prazo legal para buscar direitos trabalhistas após sair da empresa?</span>
+                        <span class="w-8 h-8 rounded-xl bg-linen-200 border border-gold-500/40 flex items-center justify-center shrink-0">
+                            <i data-lucide="chevron-down" class="faq-icon w-5 h-5 text-bordeaux-900"></i>
+                        </span>
+                    </button>
+                    <div class="faq-content">
+                        <div class="faq-inner">
+                            <div class="px-6 pb-5 text-coffee-700 text-sm sm:text-base leading-relaxed border-t border-linen-300/70 pt-4">
+                                O trabalhador possui o prazo de até <strong>2 anos</strong> contados do encerramento do contrato de trabalho para ingressar com reclamação trabalhista, podendo pleitear os direitos referentes aos últimos <strong>5 anos</strong> anteriores ao ajuizamento da ação. Buscar orientação jurídica o quanto antes ajuda a preservar provas e documentos importantes.
+                            </div>
                         </div>
                     </div>
                 </div>
@@ -1072,25 +1150,33 @@
 
         let selectedArea = 'Direito Trabalhista';
 
-        document.addEventListener('DOMContentLoaded', () => {
+        function initPlatform() {
+            if (window.__dianaPlatformInitialized) return;
+            window.__dianaPlatformInitialized = true;
+
             if (typeof lucide !== 'undefined') {
                 lucide.createIcons();
             }
 
-            document.getElementById('current-year').textContent = new Date().getFullYear();
+            const yearEl = document.getElementById('current-year');
+            if (yearEl) {
+                yearEl.textContent = new Date().getFullYear();
+            }
 
             // 1. Menu Mobile Toggle
             const mobileBtn = document.getElementById('mobile-menu-btn');
             const mobileMenu = document.getElementById('mobile-menu');
             const mobileLinks = document.querySelectorAll('.mobile-link');
 
-            mobileBtn.addEventListener('click', () => {
-                mobileMenu.classList.toggle('hidden');
-            });
+            if (mobileBtn && mobileMenu) {
+                mobileBtn.addEventListener('click', () => {
+                    mobileMenu.classList.toggle('hidden');
+                });
+            }
 
             mobileLinks.forEach(link => {
                 link.addEventListener('click', () => {
-                    mobileMenu.classList.add('hidden');
+                    if (mobileMenu) mobileMenu.classList.add('hidden');
                 });
             });
 
@@ -1259,19 +1345,35 @@
             // Inicializa estado padrão
             populateTopics('Direito Trabalhista');
 
-            // 3. Acordeão FAQ
-            const faqItems = document.querySelectorAll('.faq-item');
-            faqItems.forEach(item => {
-                const trigger = item.querySelector('.faq-trigger');
-                trigger.addEventListener('click', () => {
-                    const isActive = item.classList.contains('active');
-                    faqItems.forEach(i => i.classList.remove('active'));
-                    if (!isActive) {
-                        item.classList.add('active');
-                    }
+            // 3. Acordeão FAQ com Delegação de Eventos Robusta
+            const faqContainer = document.getElementById('faq-accordion') || document;
+            faqContainer.addEventListener('click', (event) => {
+                const trigger = event.target.closest('.faq-trigger');
+                if (!trigger) return;
+
+                const currentItem = trigger.closest('.faq-item');
+                if (!currentItem) return;
+
+                const isCurrentlyOpen = currentItem.classList.contains('active');
+
+                document.querySelectorAll('.faq-item').forEach(item => {
+                    item.classList.remove('active');
+                    const btn = item.querySelector('.faq-trigger');
+                    if (btn) btn.setAttribute('aria-expanded', 'false');
                 });
+
+                if (!isCurrentlyOpen) {
+                    currentItem.classList.add('active');
+                    trigger.setAttribute('aria-expanded', 'true');
+                }
             });
-        });
+        }
+
+        if (document.readyState === 'loading') {
+            document.addEventListener('DOMContentLoaded', initPlatform);
+        } else {
+            initPlatform();
+        }
     </script>
 </body>
 </html>
