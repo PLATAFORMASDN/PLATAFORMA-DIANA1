@@ -111,29 +111,29 @@
             background-repeat: repeat;
             background-size: 320px auto;
             background-position: top center;
-        }
-
-        /* Variante Compacta para Molduras e Cartões Bordô */
-        .bordeaux-monogram-card {
-            background-color: #2B070E;
-            background-image: 
-                linear-gradient(180deg, rgba(24, 4, 8, 0.22) 0%, rgba(24, 4, 8, 0.34) 100%),
-                url('FUNDO BORDO COM DS.jpeg'),
-                url('FUNDO BORDO COM DS.jpg');
-            background-repeat: repeat;
-            background-size: 240px auto;
-            background-position: center top;
-        }
-
-        /* Faixa Timbrada Clara de Apresentação: FUNDO COM CONTATO BRANCO */
+        /* Faixa Timbrada Clara de Apresentação: FUNDO COM CONTATO BRANCO (apenas fundo e pilar do DS, sem faixa de contatos/logo inferior) */
         .banner-timbrado-branco {
+            position: relative;
+            overflow: hidden;
             background-color: #FFFFFF;
             background-image: 
-                linear-gradient(90deg, rgba(255, 255, 255, 0.96) 0%, rgba(255, 255, 255, 0.88) 58%, rgba(255, 255, 255, 0.18) 100%),
+                linear-gradient(90deg, rgba(255, 255, 255, 0.96) 0%, rgba(255, 255, 255, 0.85) 56%, rgba(255, 255, 255, 0.12) 100%),
                 url('FUNDO COM CONTATO BRANCO.jpeg'),
                 url('FUNDO COM CONTATO BRANCO.jpg');
-            background-size: cover;
-            background-position: right bottom;
+            background-size: 100% 124%;
+            background-position: right top;
+            background-repeat: no-repeat;
+        }
+        .banner-timbrado-branco::after {
+            content: '';
+            position: absolute;
+            right: 0;
+            bottom: 0;
+            width: 340px;
+            height: 76px;
+            background: linear-gradient(135deg, rgba(255, 255, 255, 0) 0%, #FFFFFF 38%);
+            pointer-events: none;
+            z-index: 1;
         }
 
         /* Banner Escuro Institucional: FUNDO COM CONTATO BORDO */
@@ -410,7 +410,7 @@
     <section class="py-12 letterhead-section">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="banner-timbrado-branco rounded-3xl border-2 border-gold-500/50 shadow-editorial p-7 sm:p-10 lg:p-12 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-8">
-                <div class="max-w-2xl space-y-3">
+                <div class="relative z-10 max-w-2xl space-y-3">
                     <div class="inline-flex items-center gap-2.5">
                         <img 
                             src="DS DOURADO.jpeg" 
@@ -428,7 +428,7 @@
                     </p>
                 </div>
 
-                <div class="flex flex-col sm:flex-row gap-3 w-full lg:w-auto shrink-0">
+                <div class="relative z-10 flex flex-col sm:flex-row gap-3 w-full lg:w-auto shrink-0">
                     <a href="https://wa.me/5588996412213?text=Ol%C3%A1%2C%20Dra.%20Diana%20Saraiva!%20Gostaria%20de%20tirar%20uma%20d%C3%BAvida%20sobre%20meu%20caso." target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2.5 bg-bordeaux-900 hover:bg-bordeaux-800 text-white font-bold px-6 py-4 rounded-xl border border-gold-500/60 shadow-md transition-all text-sm">
                         <i data-lucide="message-circle" class="w-4 h-4 text-emerald-400"></i>
                         <span>Conversar Agora</span>
