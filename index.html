@@ -1,0 +1,1511 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Diana Saraiva | Advocacia e Consultoria Jurídica</title>
+    <meta name="description" content="Diana Saraiva — Advocacia e Consultoria Jurídica especializada em Direito Trabalhista e Previdenciário. Atendimento humanizado, ético e transparente.">
+    
+    <!-- Favicon Oficial (DS BORDO) -->
+    <link rel="icon" type="image/jpeg" href="DS BORDO.jpeg">
+    <link rel="apple-touch-icon" href="DS BORDO.jpeg">
+    
+    <!-- Google Fonts: Cormorant Garamond, Playfair Display & Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- Configuração da Paleta Oficial Diana Saraiva -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        bordeaux: {
+                            950: '#21050A',
+                            900: '#3B0B14', // Bordô Profundo Oficial
+                            800: '#52111D',
+                            700: '#6D1929',
+                        },
+                        gold: {
+                            100: '#F5EFE2',
+                            200: '#E8DEC8',
+                            300: '#D6C29C',
+                            400: '#C4AB7C',
+                            500: '#B09464', // Dourado / Ocre Metálico Oficial
+                            600: '#9E8050',
+                            700: '#7D633A',
+                        },
+                        coffee: {
+                            950: '#18110B',
+                            900: '#2A1F14', // Marrom Café Escuro Oficial
+                            800: '#3D2E1E',
+                            700: '#59442E',
+                        },
+                        linen: {
+                            50: '#FDFCFB',
+                            100: '#FAF8F5',
+                            200: '#F3EFEA',
+                            300: '#E5DDD2',
+                        }
+                    },
+                    fontFamily: {
+                        serif: ['"Playfair Display"', '"Cormorant Garamond"', 'Georgia', 'serif'],
+                        display: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+                        sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+                    },
+                    boxShadow: {
+                        'editorial': '0 24px 60px -15px rgba(42, 31, 20, 0.14)',
+                        'bordeaux': '0 24px 55px -12px rgba(59, 11, 20, 0.38)',
+                        'gold-glow': '0 12px 32px -6px rgba(176, 148, 100, 0.42)',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Fundo Base Timbrado Oficial: FUNDO BRANCO COM DS */
+        body {
+            background-color: #FAF8F5;
+            background-image: url('FUNDO BRANCO COM DS.jpeg'), url('FUNDO BRANCO COM DS.jpg');
+            background-repeat: repeat;
+            background-size: 420px auto;
+            background-attachment: fixed;
+            background-position: top center;
+            color: #2A1F14;
+            overflow-x: hidden;
+        }
+
+        /* Cabeçalho Translúcido Editorial */
+        .glass-header {
+            background: rgba(253, 252, 251, 0.92);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+        }
+
+        /* Hero com Textura de Papelaria de Luxo: CAPA COM DS */
+        .hero-capa-bg {
+            background-color: #FAF8F5;
+            background-image: 
+                linear-gradient(125deg, rgba(253, 252, 251, 0.94) 0%, rgba(250, 248, 245, 0.84) 55%, rgba(243, 239, 234, 0.72) 100%),
+                url('CAPA COM DS.jpeg'),
+                url('CAPA COM DS.jpg');
+            background-size: cover;
+            background-position: center right;
+        }
+
+        /* Textura Bordô Profundo Oficial: FUNDO BORDO COM DS */
+        .bordeaux-monogram-bg {
+            background-color: #2B070E;
+            background-image: 
+                linear-gradient(180deg, rgba(24, 4, 8, 0.32) 0%, rgba(24, 4, 8, 0.14) 50%, rgba(24, 4, 8, 0.38) 100%),
+                url('FUNDO BORDO COM DS.jpeg'),
+                url('FUNDO BORDO COM DS.jpg');
+            background-repeat: repeat;
+            background-size: 320px auto;
+            background-position: top center;
+        }
+
+        /* Variante Compacta para Molduras e Cartões Bordô */
+        .bordeaux-monogram-card {
+            background-color: #2B070E;
+            background-image: 
+                linear-gradient(180deg, rgba(24, 4, 8, 0.22) 0%, rgba(24, 4, 8, 0.34) 100%),
+                url('FUNDO BORDO COM DS.jpeg'),
+                url('FUNDO BORDO COM DS.jpg');
+            background-repeat: repeat;
+            background-size: 240px auto;
+            background-position: center top;
+        }
+
+        /* Faixa Timbrada Clara de Apresentação: FUNDO COM CONTATO BRANCO */
+        .banner-timbrado-branco {
+            background-color: #FFFFFF;
+            background-image: 
+                linear-gradient(90deg, rgba(255, 255, 255, 0.96) 0%, rgba(255, 255, 255, 0.88) 58%, rgba(255, 255, 255, 0.18) 100%),
+                url('FUNDO COM CONTATO BRANCO.jpeg'),
+                url('FUNDO COM CONTATO BRANCO.jpg');
+            background-size: cover;
+            background-position: right bottom;
+        }
+
+        /* Banner Escuro Institucional: FUNDO COM CONTATO BORDO */
+        .banner-contato-bordo {
+            background-color: #140806;
+            background-image: 
+                linear-gradient(180deg, rgba(33, 5, 10, 0.72) 0%, rgba(20, 8, 6, 0.55) 65%, rgba(20, 8, 6, 0.20) 100%),
+                url('FUNDO COM CONTATO BORDO.jpeg'),
+                url('FUNDO COM CONTATO BORDO.jpg');
+            background-size: cover;
+            background-position: bottom center;
+        }
+
+        /* Véu sutil sobre o papel timbrado para legibilidade cristalina */
+        .letterhead-section {
+            background: linear-gradient(180deg, rgba(253, 252, 251, 0.45) 0%, rgba(250, 248, 245, 0.62) 100%);
+        }
+
+        /* Cartões Editoriais Translúcidos */
+        .letterhead-card {
+            background: rgba(255, 255, 255, 0.94);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+        }
+
+        .card-hover {
+            transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s ease, border-color 0.35s ease;
+        }
+        .card-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 24px 48px -14px rgba(59, 11, 20, 0.18);
+            border-color: #B09464;
+        }
+
+        /* Acordeão FAQ */
+        .faq-content {
+            display: grid;
+            grid-template-rows: 0fr;
+            opacity: 0;
+            transition: grid-template-rows 0.35s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.28s ease;
+        }
+        .faq-item.active .faq-content {
+            grid-template-rows: 1fr;
+            opacity: 1;
+        }
+        .faq-inner {
+            min-height: 0;
+            overflow: hidden;
+        }
+        .faq-icon {
+            transition: transform 0.3s ease;
+            pointer-events: none;
+        }
+        .faq-item.active .faq-icon {
+            transform: rotate(180deg);
+        }
+        .faq-trigger * {
+            pointer-events: none;
+        }
+
+        /* Pulso sutil para botão flutuante */
+        @keyframes pulse-ring {
+            0% { transform: scale(0.95); opacity: 0.65; }
+            70% { transform: scale(1.25); opacity: 0; }
+            100% { transform: scale(1.25); opacity: 0; }
+        }
+        .float-pulse::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            border-radius: 9999px;
+            background-color: #16A34A;
+            z-index: -1;
+            animation: pulse-ring 2.4s infinite cubic-bezier(0.215, 0.61, 0.355, 1);
+        }
+    </style>
+</head>
+<body class="font-sans antialiased selection:bg-bordeaux-900 selection:text-gold-200">
+
+    <!-- =========================================================
+         1. HEADER FIXO COM LOGOTIPO OFICIAL (DS BORDO)
+         ========================================================= -->
+    <header id="navbar" class="fixed top-0 left-0 right-0 z-50 glass-header border-b border-gold-500/35 transition-all duration-300 shadow-xs">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20 sm:h-24">
+                
+                <!-- Logotipo Oficial DS BORDO + Assinatura -->
+                <a href="#inicio" class="flex items-center gap-3.5 group focus:outline-none">
+                    <div class="w-12 h-12 sm:w-14 sm:h-14 rounded-2xl bg-bordeaux-900 border-2 border-gold-500/80 flex items-center justify-center shadow-md group-hover:border-gold-400 transition-all overflow-hidden shrink-0">
+                        <img 
+                            src="DS BORDO.jpeg" 
+                            alt="Logotipo Oficial Diana Saraiva Advocacia e Consultoria Jurídica"
+                            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+                            onerror="if (!this.dataset.triedJpg) { this.dataset.triedJpg = '1'; this.src = 'DS BORDO.jpg'; } else { this.onerror = null; this.src = 'https://placehold.co/120x120/3B0B14/B09464?text=DS'; }"
+                        >
+                    </div>
+
+                    <div class="flex flex-col">
+                        <span class="font-display text-2xl sm:text-[1.75rem] font-bold text-coffee-900 tracking-tight leading-none">
+                            Diana Saraiva
+                        </span>
+                        <span class="text-[9.5px] sm:text-[10.5px] uppercase tracking-[0.22em] text-gold-700 font-bold mt-1">
+                            Advocacia e Consultoria Jurídica
+                        </span>
+                    </div>
+                </a>
+
+                <!-- Navegação Desktop -->
+                <nav class="hidden lg:flex items-center gap-7">
+                    <a href="#inicio" class="text-sm font-semibold text-coffee-900 hover:text-bordeaux-900 transition-colors">Início</a>
+                    <a href="#areas" class="text-sm font-semibold text-coffee-900 hover:text-bordeaux-900 transition-colors">Áreas de Atuação</a>
+                    <a href="#sobre" class="text-sm font-semibold text-coffee-900 hover:text-bordeaux-900 transition-colors">Sobre a Advogada</a>
+                    <a href="#como-funciona" class="text-sm font-semibold text-coffee-900 hover:text-bordeaux-900 transition-colors">Como Funciona</a>
+                    <a href="#faq" class="text-sm font-semibold text-coffee-900 hover:text-bordeaux-900 transition-colors">Dúvidas Frequentes</a>
+                </nav>
+
+                <!-- Botão CTA Header & Menu Mobile Trigger -->
+                <div class="flex items-center gap-3">
+                    <a href="https://wa.me/5588996412213?text=Ol%C3%A1%2C%20Dra.%20Diana%20Saraiva!%20Gostaria%20de%20agendar%20uma%20consulta%20jur%C3%ADdica." target="_blank" rel="noopener noreferrer" class="hidden sm:inline-flex items-center gap-2.5 bg-bordeaux-900 hover:bg-bordeaux-800 text-linen-50 text-sm font-semibold px-5 py-3 rounded-xl border border-gold-500/60 shadow-sm transition-all hover:shadow-md">
+                        <i data-lucide="message-circle" class="w-4 h-4 text-emerald-400"></i>
+                        <span>Agendar Consulta</span>
+                    </a>
+
+                    <button id="mobile-menu-btn" aria-label="Abrir Menu" class="lg:hidden p-2.5 rounded-xl text-coffee-900 hover:bg-linen-200 transition-colors">
+                        <i data-lucide="menu" id="menu-icon" class="w-6 h-6"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Menu Mobile Dropdown -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-white/95 backdrop-blur-md border-b border-gold-500/30 px-4 pt-3 pb-6 space-y-1.5 shadow-xl">
+            <a href="#inicio" class="mobile-link block px-4 py-3 rounded-xl text-base font-medium text-coffee-900 hover:bg-linen-200">Início</a>
+            <a href="#areas" class="mobile-link block px-4 py-3 rounded-xl text-base font-medium text-coffee-900 hover:bg-linen-200">Áreas de Atuação</a>
+            <a href="#sobre" class="mobile-link block px-4 py-3 rounded-xl text-base font-medium text-coffee-900 hover:bg-linen-200">Sobre a Advogada</a>
+            <a href="#como-funciona" class="mobile-link block px-4 py-3 rounded-xl text-base font-medium text-coffee-900 hover:bg-linen-200">Como Funciona</a>
+            <a href="#faq" class="mobile-link block px-4 py-3 rounded-xl text-base font-medium text-coffee-900 hover:bg-linen-200">Dúvidas Frequentes</a>
+            <div class="pt-3">
+                <a href="https://wa.me/5588996412213?text=Ol%C3%A1%2C%20Dra.%20Diana%20Saraiva!%20Gostaria%20de%20agendar%20uma%20consulta%20jur%C3%ADdica." target="_blank" rel="noopener noreferrer" class="mobile-link flex items-center justify-center gap-2 w-full bg-emerald-700 hover:bg-emerald-800 text-white font-semibold py-3.5 rounded-xl border border-gold-500/40 shadow-md">
+                    <i data-lucide="message-circle" class="w-4 h-4 text-white"></i>
+                    Agendar Consulta pelo WhatsApp
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- =========================================================
+         2. HERO SECTION COM TEXTURA "CAPA COM DS" E RETRATO "ADV"
+         ========================================================= -->
+    <section id="inicio" class="hero-capa-bg pt-32 pb-20 lg:pt-40 lg:pb-28 relative overflow-hidden border-b-2 border-gold-500/40">
+        <!-- Ornamentos Sutis -->
+        <div class="absolute top-24 right-0 w-96 h-96 bg-gold-500/15 rounded-full blur-3xl pointer-events-none"></div>
+        <div class="absolute bottom-0 left-0 w-80 h-80 bg-bordeaux-900/10 rounded-full blur-3xl pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-12 items-center">
+                
+                <!-- Coluna Editorial (Esquerda) -->
+                <div class="lg:col-span-7 space-y-7 text-center lg:text-left">
+                    <!-- Selo de Autoridade com Monograma DS DOURADO -->
+                    <div class="inline-flex items-center gap-3 px-4 py-2 rounded-full bg-bordeaux-900 border border-gold-500/70 shadow-md">
+                        <img 
+                            src="DS DOURADO.jpeg" 
+                            alt="Monograma DS"
+                            class="w-6 h-6 rounded-full object-cover border border-gold-300/60"
+                            onerror="if (!this.dataset.triedJpg) { this.dataset.triedJpg = '1'; this.src = 'DS DOURADO.jpg'; } else { this.style.display = 'none'; }"
+                        >
+                        <span class="text-xs sm:text-sm font-semibold tracking-wide text-gold-200">
+                            Direito Trabalhista &bull; Direito Previdenciário
+                        </span>
+                    </div>
+
+                    <!-- Headline Editorial -->
+                    <h1 class="font-serif text-3xl sm:text-5xl lg:text-[3.4rem] font-bold leading-[1.14] tracking-tight text-coffee-900">
+                        Seus direitos defendidos com <span class="text-bordeaux-900 italic underline decoration-gold-500 decoration-2 underline-offset-8">acolhimento, técnica</span> e total clareza.
+                    </h1>
+
+                    <!-- Bloco de Apresentação em Cartão Limpo -->
+                    <div class="letterhead-card rounded-2xl p-5 sm:p-6 border border-gold-500/40 shadow-editorial max-w-2xl mx-auto lg:mx-0">
+                        <p class="text-base sm:text-lg text-coffee-800 leading-relaxed font-normal">
+                            Atuação dedicada à proteção dos direitos do trabalhador e à conquista segura de aposentadorias, auxílios e benefícios junto ao INSS. Atendimento humanizado e sem juridiquês para você decidir cada passo com confiança.
+                        </p>
+                    </div>
+
+                    <!-- Botões Principais -->
+                    <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-1">
+                        <a href="https://wa.me/5588996412213?text=Ol%C3%A1%2C%20Dra.%20Diana%20Saraiva!%20Gostaria%20de%20agendar%20uma%20consulta%20jur%C3%ADdica." target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto inline-flex items-center justify-center gap-3 bg-bordeaux-900 hover:bg-bordeaux-800 text-white font-bold px-8 py-4 rounded-xl border-2 border-gold-500/70 shadow-bordeaux transition-all transform hover:-translate-y-0.5 text-base">
+                            <i data-lucide="message-circle" class="w-5 h-5 text-emerald-400"></i>
+                            <span>Agendar Consulta no WhatsApp</span>
+                        </a>
+
+                        <a href="#triagem" class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 bg-white hover:bg-gold-500 hover:text-coffee-950 text-coffee-900 border-2 border-gold-500/70 font-semibold px-6 py-4 rounded-xl shadow-sm transition-all text-base">
+                            <i data-lucide="clipboard-list" class="w-5 h-5 text-bordeaux-900"></i>
+                            <span>Preparar Pré-Atendimento</span>
+                        </a>
+                    </div>
+
+                    <!-- Diferenciais em 3 Cartões Compactos -->
+                    <div class="pt-3 grid grid-cols-3 gap-3 sm:gap-4 max-w-xl mx-auto lg:mx-0 text-left">
+                        <div class="letterhead-card p-3.5 sm:p-4 rounded-2xl border border-gold-500/35 shadow-xs">
+                            <p class="text-bordeaux-900 font-serif text-base sm:text-lg font-bold">Humanizado</p>
+                            <p class="text-xs text-coffee-700 mt-0.5">Escuta atenta à sua história</p>
+                        </div>
+                        <div class="letterhead-card p-3.5 sm:p-4 rounded-2xl border border-gold-500/35 shadow-xs">
+                            <p class="text-bordeaux-900 font-serif text-base sm:text-lg font-bold">Estratégico</p>
+                            <p class="text-xs text-coffee-700 mt-0.5">Análise detalhada de provas</p>
+                        </div>
+                        <div class="letterhead-card p-3.5 sm:p-4 rounded-2xl border border-gold-500/35 shadow-xs">
+                            <p class="text-bordeaux-900 font-serif text-base sm:text-lg font-bold">Acessível</p>
+                            <p class="text-xs text-coffee-700 mt-0.5">Online ou presencial</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Coluna Retrato Oficial "ADV" (Direita) -->
+                <div class="lg:col-span-5 flex justify-center">
+                    <div class="relative w-full max-w-md">
+                        <!-- Moldura Dourada Rotacionada -->
+                        <div class="absolute -inset-3 rounded-[2.2rem] border-2 border-gold-500/60 bg-bordeaux-900/10 transform rotate-2 pointer-events-none"></div>
+                        
+                        <!-- Card Principal da Foto -->
+                        <div class="relative bordeaux-monogram-card p-2.5 rounded-[2rem] border-2 border-gold-500 shadow-2xl overflow-hidden">
+                            <div class="relative h-[410px] sm:h-[460px] w-full rounded-[1.5rem] overflow-hidden bg-linen-100">
+                                <img 
+                                    src="ADV.jpeg" 
+                                    alt="Dra. Diana Saraiva — Advogada Trabalhista e Previdenciária"
+                                    class="w-full h-full object-cover scale-[1.03]"
+                                    style="object-fit: cover; object-position: top center;"
+                                    onerror="if (!this.dataset.triedJpg) { this.dataset.triedJpg = '1'; this.src = 'ADV.jpg'; } else { this.onerror = null; this.src = 'https://placehold.co/600x750/3B0B14/E8DEC8?text=Dra.+Diana+Saraiva'; }"
+                                >
+                                <!-- Gradiente inferior sutil -->
+                                <div class="absolute inset-x-0 bottom-0 h-28 bg-gradient-to-t from-bordeaux-950/85 via-bordeaux-950/35 to-transparent"></div>
+                                
+                                <!-- Selo Superior Flutuante -->
+                                <div class="absolute top-3.5 left-3.5 right-3.5 flex items-center justify-between gap-2">
+                                    <span class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-bordeaux-950/92 backdrop-blur-md border border-gold-500/70 text-gold-200 text-xs font-semibold shadow-md">
+                                        <i data-lucide="shield-check" class="w-3.5 h-3.5 text-gold-400"></i>
+                                        Atendimento Ético e Personalizado
+                                    </span>
+                                </div>
+
+                                <!-- Cartão Sólido Inferior com Assinatura e Logo DS BORDO -->
+                                <div class="absolute bottom-3 left-3 right-3 bg-[#FAF8F5] border-2 border-gold-500 rounded-2xl p-3.5 flex items-center justify-between gap-3 shadow-[0_12px_28px_rgba(20,4,8,0.45)]">
+                                    <div class="flex items-center gap-3">
+                                        <div class="w-11 h-11 rounded-xl bg-bordeaux-900 border border-gold-500/80 flex items-center justify-center shrink-0 overflow-hidden shadow-xs">
+                                            <img 
+                                                src="DS BORDO.jpeg" 
+                                                alt="Monograma Diana Saraiva"
+                                                class="w-full h-full object-cover"
+                                                onerror="if (!this.dataset.triedJpg) { this.dataset.triedJpg = '1'; this.src = 'DS BORDO.jpg'; } else { this.onerror = null; this.src = 'https://placehold.co/80x80/3B0B14/B09464?text=DS'; }"
+                                            >
+                                        </div>
+                                        <div>
+                                            <h2 class="font-display text-lg font-bold text-bordeaux-900 leading-tight">Dra. Diana Saraiva</h2>
+                                            <p class="text-[10px] uppercase tracking-[0.16em] text-gold-700 font-bold">Advocacia e Consultoria Jurídica</p>
+                                        </div>
+                                    </div>
+                                    <a href="#triagem" aria-label="Iniciar triagem" class="w-10 h-10 rounded-xl bg-bordeaux-900 hover:bg-gold-500 text-gold-300 hover:text-coffee-950 border border-gold-500/50 flex items-center justify-center shrink-0 transition-colors">
+                                        <i data-lucide="arrow-up-right" class="w-5 h-5"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- =========================================================
+         3. FAIXA TIMBRADA DE DESTAQUE ("FUNDO COM CONTATO BRANCO")
+         ========================================================= -->
+    <section class="py-12 letterhead-section">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="banner-timbrado-branco rounded-3xl border-2 border-gold-500/50 shadow-editorial p-7 sm:p-10 lg:p-12 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-8">
+                <div class="max-w-2xl space-y-3">
+                    <div class="inline-flex items-center gap-2.5">
+                        <img 
+                            src="DS DOURADO.jpeg" 
+                            alt="Selo DS Dourado"
+                            class="w-9 h-9 rounded-xl object-cover border border-gold-600/40 shadow-xs"
+                            onerror="if (!this.dataset.triedJpg) { this.dataset.triedJpg = '1'; this.src = 'DS DOURADO.jpg'; } else { this.style.display = 'none'; }"
+                        >
+                        <span class="text-xs font-bold uppercase tracking-[0.22em] text-bordeaux-900">Consultoria Jurídica Especializada</span>
+                    </div>
+                    <h2 class="font-serif text-2xl sm:text-3xl font-bold text-coffee-900 leading-snug">
+                        Não deixe dúvidas sobre seu contrato de trabalho ou seu benefício no INSS sem resposta.
+                    </h2>
+                    <p class="text-sm sm:text-base text-coffee-800 leading-relaxed">
+                        Uma orientação preventiva ou a análise correta dos seus documentos pode evitar prejuízos financeiros e garantir o que é seu por direito.
+                    </p>
+                </div>
+
+                <div class="flex flex-col sm:flex-row gap-3 w-full lg:w-auto shrink-0">
+                    <a href="https://wa.me/5588996412213?text=Ol%C3%A1%2C%20Dra.%20Diana%20Saraiva!%20Gostaria%20de%20tirar%20uma%20d%C3%BAvida%20sobre%20meu%20caso." target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2.5 bg-bordeaux-900 hover:bg-bordeaux-800 text-white font-bold px-6 py-4 rounded-xl border border-gold-500/60 shadow-md transition-all text-sm">
+                        <i data-lucide="message-circle" class="w-4 h-4 text-emerald-400"></i>
+                        <span>Conversar Agora</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =========================================================
+         4. SEÇÃO DE ÁREAS DE ATUAÇÃO (CARTÕES INTERATIVOS)
+         ========================================================= -->
+    <section id="areas" class="py-16 lg:py-24 letterhead-section border-b border-gold-500/30">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <!-- Cabeçalho da Seção -->
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <div class="letterhead-card inline-block px-7 py-6 rounded-3xl border border-gold-500/40 shadow-editorial space-y-3">
+                    <div class="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-[0.22em] text-gold-700">
+                        <span class="w-6 h-[1px] bg-gold-500"></span>
+                        <span>Especialidades do Escritório</span>
+                        <span class="w-6 h-[1px] bg-gold-500"></span>
+                    </div>
+                    <h2 class="font-serif text-3xl sm:text-4xl font-bold text-coffee-900">
+                        Como podemos proteger os seus direitos
+                    </h2>
+                    <p class="text-coffee-700 text-base sm:text-lg leading-relaxed">
+                        Selecione abaixo a situação que mais se aproxima do seu caso para preencher automaticamente o formulário de pré-atendimento.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Grid das Duas Áreas Principais -->
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-10">
+                
+                <!-- CARTÃO 1: DIREITO TRABALHISTA -->
+                <div class="letterhead-card rounded-3xl p-7 sm:p-9 border-2 border-gold-500/40 shadow-editorial card-hover flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between gap-4 mb-6">
+                            <div class="w-14 h-14 rounded-2xl bg-bordeaux-900 border border-gold-500/50 text-gold-400 flex items-center justify-center shadow-md">
+                                <i data-lucide="scale" class="w-7 h-7"></i>
+                            </div>
+                            <span class="px-3.5 py-1.5 rounded-full bg-linen-200 border border-gold-500/50 text-bordeaux-900 text-xs font-bold">
+                                Defesa do Trabalhador
+                            </span>
+                        </div>
+
+                        <h3 class="font-serif text-2xl sm:text-3xl font-bold text-coffee-900 mb-3">
+                            Direito Trabalhista
+                        </h3>
+                        <p class="text-coffee-700 text-sm sm:text-base leading-relaxed mb-6">
+                            Atuação firme para assegurar que o seu trabalho seja respeitado e que todas as verbas, garantias e direitos previstos na CLT sejam integralmente pagos.
+                        </p>
+
+                        <!-- 6 Subtemas Trabalhistas Clicáveis -->
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                            <button type="button" onclick="selectTopicFromCard('Rescisão Indireta', 'Direito Trabalhista')" class="text-left p-3.5 rounded-2xl bg-linen-100 hover:bg-bordeaux-900 hover:text-white border border-gold-500/30 transition-all group flex items-start justify-between gap-2">
+                                <div class="flex items-start gap-2.5">
+                                    <i data-lucide="check-circle-2" class="w-4 h-4 text-gold-600 group-hover:text-gold-400 shrink-0 mt-0.5"></i>
+                                    <div>
+                                        <span class="font-bold text-sm block">Rescisão Indireta</span>
+                                        <span class="text-[11px] text-coffee-700 group-hover:text-linen-200">Falta de FGTS, atrasos salariais e faltas graves.</span>
+                                    </div>
+                                </div>
+                            </button>
+
+                            <button type="button" onclick="selectTopicFromCard('Verbas Rescisórias e Cálculo de Acerto', 'Direito Trabalhista')" class="text-left p-3.5 rounded-2xl bg-linen-100 hover:bg-bordeaux-900 hover:text-white border border-gold-500/30 transition-all group flex items-start justify-between gap-2">
+                                <div class="flex items-start gap-2.5">
+                                    <i data-lucide="check-circle-2" class="w-4 h-4 text-gold-600 group-hover:text-gold-400 shrink-0 mt-0.5"></i>
+                                    <div>
+                                        <span class="font-bold text-sm block">Verbas Rescisórias</span>
+                                        <span class="text-[11px] text-coffee-700 group-hover:text-linen-200">Conferência de acerto, aviso prévio e multa de 40%.</span>
+                                    </div>
+                                </div>
+                            </button>
+
+                            <button type="button" onclick="selectTopicFromCard('Horas Extras e Intervalo Intrajornada', 'Direito Trabalhista')" class="text-left p-3.5 rounded-2xl bg-linen-100 hover:bg-bordeaux-900 hover:text-white border border-gold-500/30 transition-all group flex items-start justify-between gap-2">
+                                <div class="flex items-start gap-2.5">
+                                    <i data-lucide="check-circle-2" class="w-4 h-4 text-gold-600 group-hover:text-gold-400 shrink-0 mt-0.5"></i>
+                                    <div>
+                                        <span class="font-bold text-sm block">Horas Extras</span>
+                                        <span class="text-[11px] text-coffee-700 group-hover:text-linen-200">Jornadas excedentes, banco de horas e intervalos.</span>
+                                    </div>
+                                </div>
+                            </button>
+
+                            <button type="button" onclick="selectTopicFromCard('Vínculo Empregatício sem Carteira Assinada', 'Direito Trabalhista')" class="text-left p-3.5 rounded-2xl bg-linen-100 hover:bg-bordeaux-900 hover:text-white border border-gold-500/30 transition-all group flex items-start justify-between gap-2">
+                                <div class="flex items-start gap-2.5">
+                                    <i data-lucide="check-circle-2" class="w-4 h-4 text-gold-600 group-hover:text-gold-400 shrink-0 mt-0.5"></i>
+                                    <div>
+                                        <span class="font-bold text-sm block">Vínculo Empregatício</span>
+                                        <span class="text-[11px] text-coffee-700 group-hover:text-linen-200">Trabalho sem registro em CTPS ou pejotização.</span>
+                                    </div>
+                                </div>
+                            </button>
+
+                            <button type="button" onclick="selectTopicFromCard('Assédio Moral e Danos Morais no Trabalho', 'Direito Trabalhista')" class="text-left p-3.5 rounded-2xl bg-linen-100 hover:bg-bordeaux-900 hover:text-white border border-gold-500/30 transition-all group flex items-start justify-between gap-2">
+                                <div class="flex items-start gap-2.5">
+                                    <i data-lucide="check-circle-2" class="w-4 h-4 text-gold-600 group-hover:text-gold-400 shrink-0 mt-0.5"></i>
+                                    <div>
+                                        <span class="font-bold text-sm block">Assédio / Danos Morais</span>
+                                        <span class="text-[11px] text-coffee-700 group-hover:text-linen-200">Ambiente abusivo, humilhações e estabilidade.</span>
+                                    </div>
+                                </div>
+                            </button>
+
+                            <button type="button" onclick="selectTopicFromCard('Acidente de Trabalho e Doença Ocupacional', 'Direito Trabalhista')" class="text-left p-3.5 rounded-2xl bg-linen-100 hover:bg-bordeaux-900 hover:text-white border border-gold-500/30 transition-all group flex items-start justify-between gap-2">
+                                <div class="flex items-start gap-2.5">
+                                    <i data-lucide="check-circle-2" class="w-4 h-4 text-gold-600 group-hover:text-gold-400 shrink-0 mt-0.5"></i>
+                                    <div>
+                                        <span class="font-bold text-sm block">Acidente de Trabalho</span>
+                                        <span class="text-[11px] text-coffee-700 group-hover:text-linen-200">Estabilidade acidentária, CAT e indenizações.</span>
+                                    </div>
+                                </div>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="pt-7 mt-7 border-t border-linen-300">
+                        <button type="button" onclick="selectTopicFromCard('Análise Geral em Direito Trabalhista', 'Direito Trabalhista')" class="w-full py-3.5 px-5 rounded-xl bg-bordeaux-900 hover:bg-bordeaux-800 text-white font-semibold text-sm flex items-center justify-center gap-2 transition-colors border border-gold-500/50 shadow-sm">
+                            <span>Consultar sobre Direito Trabalhista</span>
+                            <i data-lucide="arrow-right" class="w-4 h-4 text-gold-400"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- CARTÃO 2: DIREITO PREVIDENCIÁRIO -->
+                <div class="letterhead-card rounded-3xl p-7 sm:p-9 border-2 border-gold-500/40 shadow-editorial card-hover flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between gap-4 mb-6">
+                            <div class="w-14 h-14 rounded-2xl bg-gold-500 text-coffee-950 flex items-center justify-center shadow-md">
+                                <i data-lucide="heart-handshake" class="w-7 h-7"></i>
+                            </div>
+                            <span class="px-3.5 py-1.5 rounded-full bg-linen-200 border border-gold-500/50 text-bordeaux-900 text-xs font-bold">
+                                Benefícios e INSS
+                            </span>
+                        </div>
+
+                        <h3 class="font-serif text-2xl sm:text-3xl font-bold text-coffee-900 mb-3">
+                            Direito Previdenciário
+                        </h3>
+                        <p class="text-coffee-700 text-sm sm:text-base leading-relaxed mb-6">
+                            Planejamento previdenciário e atuação administrativa ou judicial para garantir a concessão, o restabelecimento ou a revisão do seu benefício junto ao INSS.
+                        </p>
+
+                        <!-- 6 Subtemas Previdenciários Clicáveis -->
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                            <button type="button" onclick="selectTopicFromCard('Aposentadorias (Idade, Tempo, Especial e Rural)', 'Direito Previdenciário')" class="text-left p-3.5 rounded-2xl bg-linen-100 hover:bg-bordeaux-900 hover:text-white border border-gold-500/30 transition-all group flex items-start justify-between gap-2">
+                                <div class="flex items-start gap-2.5">
+                                    <i data-lucide="check-circle-2" class="w-4 h-4 text-gold-600 group-hover:text-gold-400 shrink-0 mt-0.5"></i>
+                                    <div>
+                                        <span class="font-bold text-sm block">Aposentadorias</span>
+                                        <span class="text-[11px] text-coffee-700 group-hover:text-linen-200">Idade, tempo de contribuição, especial e rural.</span>
+                                    </div>
+                                </div>
+                            </button>
+
+                            <button type="button" onclick="selectTopicFromCard('Auxílio-Doença e Benefício por Incapacidade', 'Direito Previdenciário')" class="text-left p-3.5 rounded-2xl bg-linen-100 hover:bg-bordeaux-900 hover:text-white border border-gold-500/30 transition-all group flex items-start justify-between gap-2">
+                                <div class="flex items-start gap-2.5">
+                                    <i data-lucide="check-circle-2" class="w-4 h-4 text-gold-600 group-hover:text-gold-400 shrink-0 mt-0.5"></i>
+                                    <div>
+                                        <span class="font-bold text-sm block">Auxílio-Doença / Incapacidade</span>
+                                        <span class="text-[11px] text-coffee-700 group-hover:text-linen-200">Reversão de perícia negada e aposentadoria por invalidez.</span>
+                                    </div>
+                                </div>
+                            </button>
+
+                            <button type="button" onclick="selectTopicFromCard('BPC/LOAS (Idoso e Pessoa com Deficiência)', 'Direito Previdenciário')" class="text-left p-3.5 rounded-2xl bg-linen-100 hover:bg-bordeaux-900 hover:text-white border border-gold-500/30 transition-all group flex items-start justify-between gap-2">
+                                <div class="flex items-start gap-2.5">
+                                    <i data-lucide="check-circle-2" class="w-4 h-4 text-gold-600 group-hover:text-gold-400 shrink-0 mt-0.5"></i>
+                                    <div>
+                                        <span class="font-bold text-sm block">BPC / LOAS</span>
+                                        <span class="text-[11px] text-coffee-700 group-hover:text-linen-200">Amparo assistencial ao idoso (65+) e pessoa com deficiência.</span>
+                                    </div>
+                                </div>
+                            </button>
+
+                            <button type="button" onclick="selectTopicFromCard('Pensão por Morte', 'Direito Previdenciário')" class="text-left p-3.5 rounded-2xl bg-linen-100 hover:bg-bordeaux-900 hover:text-white border border-gold-500/30 transition-all group flex items-start justify-between gap-2">
+                                <div class="flex items-start gap-2.5">
+                                    <i data-lucide="check-circle-2" class="w-4 h-4 text-gold-600 group-hover:text-gold-400 shrink-0 mt-0.5"></i>
+                                    <div>
+                                        <span class="font-bold text-sm block">Pensão por Morte</span>
+                                        <span class="text-[11px] text-coffee-700 group-hover:text-linen-200">Proteção previdenciária para cônjuges e dependentes.</span>
+                                    </div>
+                                </div>
+                            </button>
+
+                            <button type="button" onclick="selectTopicFromCard('Revisão de Benefícios e Cálculo de CNIS', 'Direito Previdenciário')" class="text-left p-3.5 rounded-2xl bg-linen-100 hover:bg-bordeaux-900 hover:text-white border border-gold-500/30 transition-all group flex items-start justify-between gap-2">
+                                <div class="flex items-start gap-2.5">
+                                    <i data-lucide="check-circle-2" class="w-4 h-4 text-gold-600 group-hover:text-gold-400 shrink-0 mt-0.5"></i>
+                                    <div>
+                                        <span class="font-bold text-sm block">Revisão de Benefícios</span>
+                                        <span class="text-[11px] text-coffee-700 group-hover:text-linen-200">Correção de valores concedidos a menor pelo INSS.</span>
+                                    </div>
+                                </div>
+                            </button>
+
+                            <button type="button" onclick="selectTopicFromCard('Salário-Maternidade (Urbano e Rural)', 'Direito Previdenciário')" class="text-left p-3.5 rounded-2xl bg-linen-100 hover:bg-bordeaux-900 hover:text-white border border-gold-500/30 transition-all group flex items-start justify-between gap-2">
+                                <div class="flex items-start gap-2.5">
+                                    <i data-lucide="check-circle-2" class="w-4 h-4 text-gold-600 group-hover:text-gold-400 shrink-0 mt-0.5"></i>
+                                    <div>
+                                        <span class="font-bold text-sm block">Salário-Maternidade</span>
+                                        <span class="text-[11px] text-coffee-700 group-hover:text-linen-200">Direito garantido para seguradas urbanas, rurais e MEI.</span>
+                                    </div>
+                                </div>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="pt-7 mt-7 border-t border-linen-300">
+                        <button type="button" onclick="selectTopicFromCard('Análise Geral em Direito Previdenciário / INSS', 'Direito Previdenciário')" class="w-full py-3.5 px-5 rounded-xl bg-gold-500 hover:bg-gold-600 text-coffee-950 font-bold text-sm flex items-center justify-center gap-2 transition-colors shadow-sm">
+                            <span>Consultar sobre Benefício / INSS</span>
+                            <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- =========================================================
+         5. SEÇÃO "SOBRE A DRA. DIANA SARAIVA" (RETRATO "ADV")
+         ========================================================= -->
+    <section id="sobre" class="py-20 lg:py-28 letterhead-section">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="letterhead-card rounded-[2rem] border-2 border-gold-500/50 shadow-editorial overflow-hidden">
+                <div class="grid grid-cols-1 lg:grid-cols-12 items-stretch">
+                    
+                    <!-- Coluna Retrato Editorial "ADV" sobre "FUNDO BORDO COM DS" -->
+                    <div class="lg:col-span-5 bordeaux-monogram-card p-7 sm:p-10 flex flex-col justify-between relative overflow-hidden">
+                        <div class="relative z-10 rounded-3xl overflow-hidden border-2 border-gold-500/80 shadow-2xl bg-linen-100">
+                            <div class="relative h-[390px] sm:h-[440px] w-full overflow-hidden">
+                                <img 
+                                    src="ADV.jpeg" 
+                                    alt="Dra. Diana Saraiva em seu escritório de advocacia"
+                                    class="w-full h-full object-cover scale-[1.03]"
+                                    style="object-fit: cover; object-position: top center;"
+                                    onerror="if (!this.dataset.triedJpg) { this.dataset.triedJpg = '1'; this.src = 'ADV.jpg'; } else { this.onerror = null; this.src = 'https://placehold.co/600x750/3B0B14/E8DEC8?text=Dra.+Diana+Saraiva'; }"
+                                >
+                                <!-- Cartão Sólido Claro com Borda Dourada para Alto Contraste -->
+                                <div class="absolute bottom-3 left-3 right-3 bg-[#FAF8F5] border-2 border-gold-500 rounded-2xl px-4 py-3.5 flex items-center justify-between shadow-[0_12px_28px_rgba(20,4,8,0.45)]">
+                                    <div>
+                                        <p class="font-display text-lg font-bold text-bordeaux-900 leading-none">Diana Saraiva</p>
+                                        <p class="text-[10px] uppercase tracking-[0.18em] text-[#8C7042] font-bold mt-1.5">Advocacia e Consultoria Jurídica</p>
+                                    </div>
+                                    <span class="inline-flex items-center gap-2 px-3 py-1.5 rounded-xl bg-white border border-gold-500 text-xs font-extrabold tracking-wider text-[#1E3A8A] shadow-xs" title="Ordem dos Advogados do Brasil">
+                                        <!-- Símbolo Oficial da OAB em Cores Originais (Escudo Vermelho, Balança Dourada, Livro Branco/Azul e Louros Verdes) -->
+                                        <svg viewBox="0 0 64 64" class="w-6 h-6 shrink-0" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Símbolo Oficial da OAB">
+                                            <!-- Ramos de Louro Verdes Laterais -->
+                                            <path d="M15 47 C9 41, 8 30, 12 20 M15 47 C19 52, 25 55, 32 57" stroke="#15803D" stroke-width="2.2" stroke-linecap="round"/>
+                                            <path d="M49 47 C55 41, 56 30, 52 20 M49 47 C45 52, 39 55, 32 57" stroke="#15803D" stroke-width="2.2" stroke-linecap="round"/>
+                                            <!-- Folhas dos Ramos Verdes -->
+                                            <ellipse cx="10.5" cy="36" rx="2.1" ry="3.8" transform="rotate(-25 10.5 36)" fill="#16A34A"/>
+                                            <ellipse cx="10.5" cy="27" rx="2.1" ry="3.8" transform="rotate(-10 10.5 27)" fill="#16A34A"/>
+                                            <ellipse cx="14" cy="44" rx="2.1" ry="3.8" transform="rotate(-42 14 44)" fill="#15803D"/>
+                                            <ellipse cx="53.5" cy="36" rx="2.1" ry="3.8" transform="rotate(25 53.5 36)" fill="#16A34A"/>
+                                            <ellipse cx="53.5" cy="27" rx="2.1" ry="3.8" transform="rotate(10 53.5 27)" fill="#16A34A"/>
+                                            <ellipse cx="50" cy="44" rx="2.1" ry="3.8" transform="rotate(42 50 44)" fill="#15803D"/>
+                                            <!-- Escudo Heráldico Vermelho com Borda Dourada -->
+                                            <path d="M18 13 H46 V32 C46 43, 39 49, 32 52 C25 49, 18 43, 18 32 Z" fill="#B91C1C" stroke="#D4AF37" stroke-width="2.5"/>
+                                            <!-- Haste e Travessão da Balança Dourada -->
+                                            <line x1="32" y1="16.5" x2="32" y2="35" stroke="#FACC15" stroke-width="2.2" stroke-linecap="round"/>
+                                            <line x1="22" y1="21" x2="42" y2="21" stroke="#FACC15" stroke-width="2.2" stroke-linecap="round"/>
+                                            <!-- Pratos da Balança Dourada -->
+                                            <path d="M22 21 L19.5 27 H24.5 Z" stroke="#FDE047" stroke-width="1.2" fill="none"/>
+                                            <path d="M19 27 C19 29.4, 25 29.4, 25 27 Z" fill="#FACC15"/>
+                                            <path d="M42 21 L39.5 27 H44.5 Z" stroke="#FDE047" stroke-width="1.2" fill="none"/>
+                                            <path d="M39 27 C39 29.4, 45 29.4, 45 27 Z" fill="#FACC15"/>
+                                            <!-- Livro Aberto da Lei Branco com Detalhe Azul na Base -->
+                                            <path d="M23 36 Q27.5 34.5 32 36.5 Q36.5 34.5 41 36 V42 Q36.5 40.2 32 42.2 Q27.5 40.2 23 42 Z" fill="#FFFFFF" stroke="#1D4ED8" stroke-width="1.2"/>
+                                        </svg>
+                                        <span>OAB</span>
+                                    </span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Botão Sólido de Alto Contraste para o Instagram Oficial -->
+                        <div class="relative z-10 mt-6 text-center">
+                            <a href="https://www.instagram.com/dianasaraivaa/" target="_blank" rel="noopener noreferrer" aria-label="Instagram @DianaSaraivaa" class="inline-flex items-center justify-center gap-3 w-full py-4 px-5 rounded-2xl bg-[#FAF8F5] hover:bg-gold-500 text-coffee-950 border-2 border-gold-500 text-xs sm:text-sm font-bold transition-all shadow-[0_10px_24px_rgba(18,3,7,0.42)] hover:-translate-y-0.5 group">
+                                <span class="w-9 h-9 rounded-xl bg-gradient-to-tr from-[#F58529] via-[#DD2A7B] to-[#8134AF] border border-white/30 flex items-center justify-center shrink-0 shadow-xs transition-transform group-hover:scale-105">
+                                    <svg viewBox="0 0 24 24" class="w-5 h-5 fill-current text-white" aria-hidden="true">
+                                        <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                                    </svg>
+                                </span>
+                                <span>Acompanhe conteúdos jurídicos em <strong class="text-bordeaux-900 group-hover:text-coffee-950 underline decoration-gold-600/60 underline-offset-2">@DianaSaraivaa</strong></span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Coluna Texto Institucional e Pilares -->
+                    <div class="lg:col-span-7 p-8 sm:p-12 lg:p-14 flex flex-col justify-center space-y-6">
+                        <div class="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-[0.2em] text-gold-700">
+                            <span class="w-8 h-[1px] bg-gold-500"></span>
+                            <span>Sobre a Dra. Diana Saraiva</span>
+                        </div>
+
+                        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-coffee-900 leading-tight">
+                            Advocacia próxima, acolhedora e comprometida com a dignidade de cada cliente.
+                        </h2>
+
+                        <div class="space-y-4 text-coffee-700 text-base leading-relaxed">
+                            <p>
+                                À frente do escritório <strong class="text-coffee-900 font-semibold">Diana Saraiva — Advocacia e Consultoria Jurídica</strong>, a Dra. Diana Saraiva dedica sua atuação à defesa especializada nas áreas do <strong class="text-bordeaux-900 font-semibold">Direito Trabalhista</strong> e do <strong class="text-bordeaux-900 font-semibold">Direito Previdenciário</strong>.
+                            </p>
+                            <p>
+                                Sua prática jurídica une rigor técnico, estudo detalhado de cada documento e uma comunicação acessível — traduzindo termos complexos da lei para que você compreenda exatamente quais são os seus direitos, os caminhos possíveis e cada etapa do seu atendimento.
+                            </p>
+                        </div>
+
+                        <!-- 3 Pilares do Escritório -->
+                        <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-2">
+                            <div class="p-4 rounded-2xl bg-linen-100 border border-gold-500/35">
+                                <i data-lucide="heart" class="w-5 h-5 text-bordeaux-900 mb-2"></i>
+                                <h3 class="font-serif font-bold text-base text-coffee-900">Atendimento Humanizado</h3>
+                                <p class="text-xs text-coffee-700 mt-1">Escuta ativa e respeito à história de cada cliente.</p>
+                            </div>
+                            <div class="p-4 rounded-2xl bg-linen-100 border border-gold-500/35">
+                                <i data-lucide="compass" class="w-5 h-5 text-bordeaux-900 mb-2"></i>
+                                <h3 class="font-serif font-bold text-base text-coffee-900">Estratégia Técnica</h3>
+                                <p class="text-xs text-coffee-700 mt-1">Estudo minucioso de provas, CNIS e cálculos.</p>
+                            </div>
+                            <div class="p-4 rounded-2xl bg-linen-100 border border-gold-500/35">
+                                <i data-lucide="shield" class="w-5 h-5 text-bordeaux-900 mb-2"></i>
+                                <h3 class="font-serif font-bold text-base text-coffee-900">Transparência Total</h3>
+                                <p class="text-xs text-coffee-700 mt-1">Explicações claras sem juridiquês e sigilo ético.</p>
+                            </div>
+                        </div>
+
+                        <div class="pt-3 flex flex-wrap items-center gap-4">
+                            <a href="https://wa.me/5588996412213?text=Ol%C3%A1%2C%20Dra.%20Diana%20Saraiva!%20Gostaria%20de%20agendar%20uma%20consulta%20jur%C3%ADdica." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 bg-bordeaux-900 hover:bg-bordeaux-800 text-white font-semibold px-6 py-3.5 rounded-xl transition-colors shadow-sm border border-gold-500/40">
+                                <i data-lucide="message-circle" class="w-4 h-4 text-emerald-400"></i>
+                                <span>WhatsApp (88) 99641-2213</span>
+                            </a>
+                            <a href="mailto:diana.saraiva@outlook.com" class="inline-flex items-center gap-2 px-5 py-3.5 rounded-xl border border-gold-500/50 hover:border-bordeaux-900 text-coffee-900 font-semibold text-sm transition-colors bg-white">
+                                <i data-lucide="mail" class="w-4 h-4 text-gold-700"></i>
+                                <span>diana.saraiva@outlook.com</span>
+                            </a>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =========================================================
+         6. COMO FUNCIONA O ATENDIMENTO (3 PASSOS CLAROS)
+         ========================================================= -->
+    <section id="como-funciona" class="py-16 lg:py-24 letterhead-section border-t border-gold-500/25">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-14">
+                <div class="letterhead-card inline-block px-7 py-5 rounded-3xl border border-gold-500/35 shadow-editorial space-y-2">
+                    <span class="text-xs font-bold uppercase tracking-[0.22em] text-gold-700">Passo a Passo</span>
+                    <h2 class="font-serif text-3xl sm:text-4xl font-bold text-coffee-900">
+                        Como funciona o atendimento
+                    </h2>
+                    <p class="text-coffee-700 text-base">
+                        Um processo simples, organizado e seguro — seja presencialmente ou de forma 100% online.
+                    </p>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8">
+                <div class="letterhead-card rounded-3xl p-7 border-2 border-gold-500/35 shadow-editorial relative">
+                    <span class="w-10 h-10 rounded-xl bg-bordeaux-900 text-gold-400 font-serif font-bold text-lg flex items-center justify-center mb-5 border border-gold-500/40">1</span>
+                    <h3 class="font-serif text-xl font-bold text-coffee-900 mb-2">Relato Inicial</h3>
+                    <p class="text-sm text-coffee-700 leading-relaxed">
+                        Você seleciona sua demanda abaixo e envia seu relato inicial diretamente pelo WhatsApp ou E-mail com apenas um clique.
+                    </p>
+                </div>
+
+                <div class="letterhead-card rounded-3xl p-7 border-2 border-gold-500/35 shadow-editorial relative">
+                    <span class="w-10 h-10 rounded-xl bg-bordeaux-900 text-gold-400 font-serif font-bold text-lg flex items-center justify-center mb-5 border border-gold-500/40">2</span>
+                    <h3 class="font-serif text-xl font-bold text-coffee-900 mb-2">Análise Técnica e Documental</h3>
+                    <p class="text-sm text-coffee-700 leading-relaxed">
+                        Conversamos com calma sobre os detalhes da sua situação, analisamos seus documentos e esclarecemos todos os seus direitos.
+                    </p>
+                </div>
+
+                <div class="letterhead-card rounded-3xl p-7 border-2 border-gold-500/35 shadow-editorial relative">
+                    <span class="w-10 h-10 rounded-xl bg-gold-500 text-coffee-950 font-serif font-bold text-lg flex items-center justify-center mb-5">3</span>
+                    <h3 class="font-serif text-xl font-bold text-coffee-900 mb-2">Estratégia e Acompanhamento</h3>
+                    <p class="text-sm text-coffee-700 leading-relaxed">
+                        Definimos a melhor medida administrativa (INSS) ou judicial (Justiça do Trabalho) mantendo você informado em cada movimentação.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =========================================================
+         7. WIDGET INTERATIVO DE TRIAGEM ("FUNDO BORDO COM DS")
+         ========================================================= -->
+    <section id="triagem" class="py-20 lg:py-28 bordeaux-monogram-bg text-linen-50 relative overflow-hidden">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="text-center max-w-2xl mx-auto mb-12 space-y-3 bg-[#FAF8F5] text-coffee-900 px-6 sm:px-8 py-7 rounded-3xl border-2 border-gold-500 shadow-[0_18px_40px_rgba(20,4,8,0.45)]">
+                <span class="inline-block px-3.5 py-1 rounded-full bg-bordeaux-900 text-gold-300 text-xs font-bold uppercase tracking-[0.22em]">Agendamento Online</span>
+                <h2 class="font-serif text-3xl sm:text-4xl font-bold text-bordeaux-900">
+                    Inicie sua consulta com a Dra. Diana Saraiva
+                </h2>
+                <p class="text-coffee-800 text-sm sm:text-base leading-relaxed">
+                    Selecione a área, o subtema, informe seu nome, cidade/estado e um breve relato. Geramos automaticamente uma mensagem estruturada pronta para envio imediato.
+                </p>
+            </div>
+
+            <!-- Card do Formulário Inteligente -->
+            <div class="bg-linen-50 text-coffee-900 rounded-3xl p-6 sm:p-10 shadow-2xl border-2 border-gold-500">
+                <form id="triage-form" class="space-y-7">
+                    
+                    <!-- Passo 1: Escolha da Área -->
+                    <div>
+                        <label class="block text-sm font-bold text-coffee-900 mb-3 flex items-center gap-2">
+                            <span class="w-6 h-6 rounded-full bg-bordeaux-900 text-gold-400 text-xs flex items-center justify-center">1</span>
+                            <span>Qual área jurídica melhor se relaciona ao seu caso?</span>
+                        </label>
+                        
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5" id="area-selector">
+                            <button type="button" data-area="Direito Trabalhista" class="area-btn active-area text-left p-4 rounded-2xl border-2 border-bordeaux-900 bg-bordeaux-900 text-white transition-all flex items-center gap-3.5 shadow-sm">
+                                <div class="w-10 h-10 rounded-xl bg-gold-500/20 border border-gold-400/40 flex items-center justify-center shrink-0">
+                                    <i data-lucide="scale" class="w-5 h-5 text-gold-400"></i>
+                                </div>
+                                <div>
+                                    <span class="font-serif font-bold text-base block">Direito Trabalhista</span>
+                                    <span class="text-xs text-linen-200">Rescisão, horas extras, vínculo, assédio, acidente</span>
+                                </div>
+                            </button>
+
+                            <button type="button" data-area="Direito Previdenciário" class="area-btn text-left p-4 rounded-2xl border-2 border-linen-300 hover:border-gold-500 bg-white text-coffee-900 transition-all flex items-center gap-3.5">
+                                <div class="w-10 h-10 rounded-xl bg-linen-200 flex items-center justify-center shrink-0">
+                                    <i data-lucide="heart-handshake" class="w-5 h-5 text-bordeaux-900"></i>
+                                </div>
+                                <div>
+                                    <span class="font-serif font-bold text-base block">Direito Previdenciário</span>
+                                    <span class="text-xs text-coffee-700">Aposentadoria, auxílio-doença, BPC/LOAS, pensão</span>
+                                </div>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Passo 2: Escolha do Subtema Específico -->
+                    <div>
+                        <label for="specific-topic" class="block text-sm font-bold text-coffee-900 mb-2 flex items-center gap-2">
+                            <span class="w-6 h-6 rounded-full bg-bordeaux-900 text-gold-400 text-xs flex items-center justify-center">2</span>
+                            <span>Selecione o subtema específico da sua consulta</span>
+                        </label>
+                        
+                        <select id="specific-topic" class="w-full px-4 py-3.5 rounded-xl border border-linen-300 focus:border-bordeaux-900 focus:ring-2 focus:ring-gold-500/30 outline-none text-sm bg-white font-medium text-coffee-900">
+                            <!-- Preenchido dinamicamente via JS -->
+                        </select>
+                    </div>
+
+                    <!-- Passo 3: Dados do Solicitante -->
+                    <div>
+                        <label class="block text-sm font-bold text-coffee-900 mb-3 flex items-center gap-2">
+                            <span class="w-6 h-6 rounded-full bg-bordeaux-900 text-gold-400 text-xs flex items-center justify-center">3</span>
+                            <span>Seus dados e preferência de atendimento</span>
+                        </label>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                            <div>
+                                <label for="client-name" class="block text-xs font-semibold text-coffee-700 mb-1.5">Seu Nome Completo *</label>
+                                <input type="text" id="client-name" required placeholder="Ex: Ana Paula Oliveira" class="w-full px-4 py-3 rounded-xl border border-linen-300 focus:border-bordeaux-900 focus:ring-2 focus:ring-gold-500/25 outline-none text-sm bg-white">
+                            </div>
+
+                            <div>
+                                <label for="client-location" class="block text-xs font-semibold text-coffee-700 mb-1.5">Cidade / Estado *</label>
+                                <input type="text" id="client-location" required placeholder="Ex: Mombaça - CE" class="w-full px-4 py-3 rounded-xl border border-linen-300 focus:border-bordeaux-900 focus:ring-2 focus:ring-gold-500/25 outline-none text-sm bg-white">
+                            </div>
+
+                            <div>
+                                <label for="preferred-channel" class="block text-xs font-semibold text-coffee-700 mb-1.5">Modalidade Preferida</label>
+                                <select id="preferred-channel" class="w-full px-4 py-3 rounded-xl border border-linen-300 focus:border-bordeaux-900 focus:ring-2 focus:ring-gold-500/25 outline-none text-sm bg-white">
+                                    <option value="Atendimento Online via WhatsApp / Videochamada">Atendimento Online (WhatsApp)</option>
+                                    <option value="Atendimento Presencial com Horário Marcado">Atendimento Presencial</option>
+                                    <option value="Retorno por E-mail (diana.saraiva@outlook.com)">Retorno por E-mail</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="mt-4">
+                            <label for="client-details" class="block text-xs font-semibold text-coffee-700 mb-1.5">Relato resumido do seu caso (Opcional)</label>
+                            <textarea id="client-details" rows="2" placeholder="Ex: Fui desligado recentemente e gostaria de conferir se minhas verbas rescisórias estão corretas..." class="w-full px-4 py-3 rounded-xl border border-linen-300 focus:border-bordeaux-900 focus:ring-2 focus:ring-gold-500/25 outline-none text-sm bg-white"></textarea>
+                        </div>
+                    </div>
+
+                    <!-- Caixa de Prévia da Mensagem Estruturada -->
+                    <div class="bg-linen-200/80 rounded-2xl p-4 sm:p-5 border border-linen-300">
+                        <div class="flex flex-wrap items-center justify-between gap-2 mb-2.5">
+                            <span class="text-xs font-bold uppercase tracking-wider text-bordeaux-900 flex items-center gap-1.5">
+                                <i data-lucide="file-text" class="w-3.5 h-3.5 text-gold-700"></i>
+                                Mensagem de Pré-Atendimento Gerada em Tempo Real
+                            </span>
+                            <button type="button" id="copy-msg-btn" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-white hover:bg-bordeaux-900 hover:text-white text-coffee-900 border border-linen-300 text-xs font-semibold transition-colors shadow-xs">
+                                <i data-lucide="copy" class="w-3.5 h-3.5"></i>
+                                <span>Copiar</span>
+                            </button>
+                        </div>
+                        <pre id="message-preview" class="whitespace-pre-wrap font-sans text-xs sm:text-sm text-coffee-800 bg-white/95 p-3.5 rounded-xl border border-linen-300 leading-relaxed"></pre>
+                    </div>
+
+                    <!-- Botões de Envio Oficial -->
+                    <div class="space-y-3 pt-1">
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+                            <button type="submit" class="w-full py-4 px-6 rounded-xl bg-emerald-700 hover:bg-emerald-800 text-white font-bold text-sm sm:text-base flex items-center justify-center gap-2.5 shadow-lg transition-all transform hover:-translate-y-0.5">
+                                <i data-lucide="message-circle" class="w-5 h-5 text-white"></i>
+                                <span>Enviar no WhatsApp (88) 99641-2213</span>
+                            </button>
+
+                            <button type="button" id="send-email-btn" class="w-full py-4 px-6 rounded-xl bg-bordeaux-900 hover:bg-bordeaux-800 text-white font-bold text-sm sm:text-base flex items-center justify-center gap-2.5 border border-gold-500/40 shadow-md transition-all">
+                                <i data-lucide="mail" class="w-5 h-5 text-gold-400"></i>
+                                <span>Enviar por E-mail Oficial</span>
+                            </button>
+                        </div>
+
+                        <button type="button" id="copy-only-btn" class="w-full py-3 px-5 rounded-xl bg-white hover:bg-linen-200 text-coffee-900 border border-linen-300 font-semibold text-xs sm:text-sm flex items-center justify-center gap-2 transition-colors">
+                            <i data-lucide="clipboard-check" class="w-4 h-4 text-bordeaux-900"></i>
+                            <span>Apenas Copiar Mensagem Estruturada</span>
+                        </button>
+
+                        <div id="triage-feedback" class="hidden p-4 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-900 text-xs sm:text-sm flex items-center gap-2.5">
+                            <i data-lucide="check-circle-2" class="w-5 h-5 text-emerald-700 shrink-0"></i>
+                            <span>Mensagem estruturada copiada com sucesso! Caso o aplicativo não abra automaticamente, basta colar no WhatsApp <strong>(88) 99641-2213</strong> ou no e-mail <strong>diana.saraiva@outlook.com</strong>.</span>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- =========================================================
+         8. PERGUNTAS FREQUENTES (FAQ ACORDEÃO)
+         ========================================================= -->
+    <section id="faq" class="py-20 lg:py-28 letterhead-section">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-14">
+                <div class="letterhead-card inline-block px-7 py-5 rounded-3xl border border-gold-500/35 shadow-editorial space-y-2">
+                    <span class="text-xs font-bold uppercase tracking-[0.22em] text-gold-700">Esclarecimentos</span>
+                    <h2 class="font-serif text-3xl sm:text-4xl font-bold text-coffee-900">
+                        Dúvidas Frequentes
+                    </h2>
+                    <p class="text-coffee-700 text-base">
+                        Respostas objetivas sobre consultas online/presenciais, documentos necessários e análise de direitos.
+                    </p>
+                </div>
+            </div>
+
+            <div class="space-y-4" id="faq-accordion">
+                <!-- FAQ 1 -->
+                <div class="faq-item active letterhead-card rounded-2xl border border-gold-500/40 shadow-xs overflow-hidden transition-colors">
+                    <button type="button" aria-expanded="true" class="faq-trigger w-full px-6 py-5 text-left flex items-center justify-between gap-4 font-serif font-bold text-lg text-coffee-900 hover:text-bordeaux-900 transition-colors cursor-pointer">
+                        <span>Posso realizar minha consulta de forma 100% online em qualquer lugar do Brasil ou presencial?</span>
+                        <span class="w-8 h-8 rounded-xl bg-linen-200 border border-gold-500/40 flex items-center justify-center shrink-0">
+                            <i data-lucide="chevron-down" class="faq-icon w-5 h-5 text-bordeaux-900"></i>
+                        </span>
+                    </button>
+                    <div class="faq-content">
+                        <div class="faq-inner">
+                            <div class="px-6 pb-5 text-coffee-700 text-sm sm:text-base leading-relaxed border-t border-linen-300/70 pt-4">
+                                Sim. Realizamos atendimentos presenciais com horário agendado e também consultas <strong>100% online por videochamada ou WhatsApp</strong>, atendendo clientes em qualquer estado do Brasil com total sigilo e praticidade. Tanto os requerimentos administrativos no <em>Meu INSS</em> quanto os processos na Justiça do Trabalho são digitais.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FAQ 2 -->
+                <div class="faq-item letterhead-card rounded-2xl border border-gold-500/40 shadow-xs overflow-hidden transition-colors">
+                    <button type="button" aria-expanded="false" class="faq-trigger w-full px-6 py-5 text-left flex items-center justify-between gap-4 font-serif font-bold text-lg text-coffee-900 hover:text-bordeaux-900 transition-colors cursor-pointer">
+                        <span>Quais documentos são necessários para a primeira análise jurídica?</span>
+                        <span class="w-8 h-8 rounded-xl bg-linen-200 border border-gold-500/40 flex items-center justify-center shrink-0">
+                            <i data-lucide="chevron-down" class="faq-icon w-5 h-5 text-bordeaux-900"></i>
+                        </span>
+                    </button>
+                    <div class="faq-content">
+                        <div class="faq-inner">
+                            <div class="px-6 pb-5 text-coffee-700 text-sm sm:text-base leading-relaxed border-t border-linen-300/70 pt-4">
+                                Na primeira conversa, não se preocupe se ainda não tiver todos os papéis reunidos. Para <strong>Direito Trabalhista</strong>, ajudam: documento pessoal, Carteira de Trabalho (física ou digital), termo de rescisão, contracheques e comprovantes da relação de trabalho. Para <strong>Direito Previdenciário</strong>: documento pessoal, acesso ao portal <em>Meu INSS</em>, laudos médicos atualizados (em casos de incapacidade ou BPC/LOAS) e carta de indeferimento, caso já exista pedido anterior.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FAQ 3 -->
+                <div class="faq-item letterhead-card rounded-2xl border border-gold-500/40 shadow-xs overflow-hidden transition-colors">
+                    <button type="button" aria-expanded="false" class="faq-trigger w-full px-6 py-5 text-left flex items-center justify-between gap-4 font-serif font-bold text-lg text-coffee-900 hover:text-bordeaux-900 transition-colors cursor-pointer">
+                        <span>A empresa atrasa salários ou não deposita meu FGTS. Posso pedir rescisão indireta?</span>
+                        <span class="w-8 h-8 rounded-xl bg-linen-200 border border-gold-500/40 flex items-center justify-center shrink-0">
+                            <i data-lucide="chevron-down" class="faq-icon w-5 h-5 text-bordeaux-900"></i>
+                        </span>
+                    </button>
+                    <div class="faq-content">
+                        <div class="faq-inner">
+                            <div class="px-6 pb-5 text-coffee-700 text-sm sm:text-base leading-relaxed border-t border-linen-300/70 pt-4">
+                                Sim. Quando o empregador descumpre obrigações essenciais do contrato — como atrasos recorrentes de salário, ausência de depósitos do <strong>FGTS</strong>, não pagamento de horas extras ou assédio moral — o trabalhador pode pleitear judicialmente a <strong>rescisão indireta</strong> (a chamada "justa causa do empregador"), recebendo todas as verbas rescisórias como se tivesse sido demitido sem justa causa, incluindo multa de 40% do FGTS e guias do seguro-desemprego.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FAQ 4 -->
+                <div class="faq-item letterhead-card rounded-2xl border border-gold-500/40 shadow-xs overflow-hidden transition-colors">
+                    <button type="button" aria-expanded="false" class="faq-trigger w-full px-6 py-5 text-left flex items-center justify-between gap-4 font-serif font-bold text-lg text-coffee-900 hover:text-bordeaux-900 transition-colors cursor-pointer">
+                        <span>Trabalhei sem carteira assinada ou fazendo horas extras sem receber. Tenho direitos?</span>
+                        <span class="w-8 h-8 rounded-xl bg-linen-200 border border-gold-500/40 flex items-center justify-center shrink-0">
+                            <i data-lucide="chevron-down" class="faq-icon w-5 h-5 text-bordeaux-900"></i>
+                        </span>
+                    </button>
+                    <div class="faq-content">
+                        <div class="faq-inner">
+                            <div class="px-6 pb-5 text-coffee-700 text-sm sm:text-base leading-relaxed border-t border-linen-300/70 pt-4">
+                                Sim. Na Justiça do Trabalho vale o princípio da realidade dos fatos: havendo pessoalidade, habitualidade, subordinação e salário, é possível pedir o reconhecimento do <strong>vínculo empregatício</strong> com anotação na CTPS, férias + 1/3, 13º salário, FGTS e horas extras não pagas — inclusive por meio de mensagens, transferências, escalas e testemunhas.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FAQ 5 -->
+                <div class="faq-item letterhead-card rounded-2xl border border-gold-500/40 shadow-xs overflow-hidden transition-colors">
+                    <button type="button" aria-expanded="false" class="faq-trigger w-full px-6 py-5 text-left flex items-center justify-between gap-4 font-serif font-bold text-lg text-coffee-900 hover:text-bordeaux-900 transition-colors cursor-pointer">
+                        <span>Meu benefício, aposentadoria ou BPC/LOAS foi negado pelo INSS. O que fazer?</span>
+                        <span class="w-8 h-8 rounded-xl bg-linen-200 border border-gold-500/40 flex items-center justify-center shrink-0">
+                            <i data-lucide="chevron-down" class="faq-icon w-5 h-5 text-bordeaux-900"></i>
+                        </span>
+                    </button>
+                    <div class="faq-content">
+                        <div class="faq-inner">
+                            <div class="px-6 pb-5 text-coffee-700 text-sm sm:text-base leading-relaxed border-t border-linen-300/70 pt-4">
+                                É muito comum o INSS indeferir pedidos de aposentadoria, auxílio-doença ou <strong>BPC/LOAS</strong> por falhas no extrato contributivo (CNIS), perícia médica incompleta ou cálculo incorreto de renda familiar. Realizamos uma análise técnica completa do processo administrativo para ingressar com recurso ou ação judicial, buscando a concessão do benefício e o recebimento dos valores atrasados desde o pedido inicial.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FAQ 6 -->
+                <div class="faq-item letterhead-card rounded-2xl border border-gold-500/40 shadow-xs overflow-hidden transition-colors">
+                    <button type="button" aria-expanded="false" class="faq-trigger w-full px-6 py-5 text-left flex items-center justify-between gap-4 font-serif font-bold text-lg text-coffee-900 hover:text-bordeaux-900 transition-colors cursor-pointer">
+                        <span>Qual o prazo legal para buscar direitos trabalhistas após sair da empresa?</span>
+                        <span class="w-8 h-8 rounded-xl bg-linen-200 border border-gold-500/40 flex items-center justify-center shrink-0">
+                            <i data-lucide="chevron-down" class="faq-icon w-5 h-5 text-bordeaux-900"></i>
+                        </span>
+                    </button>
+                    <div class="faq-content">
+                        <div class="faq-inner">
+                            <div class="px-6 pb-5 text-coffee-700 text-sm sm:text-base leading-relaxed border-t border-linen-300/70 pt-4">
+                                O trabalhador possui o prazo de até <strong>2 anos</strong> contados do encerramento do contrato de trabalho para ingressar com reclamação trabalhista, podendo pleitear os direitos referentes aos últimos <strong>5 anos</strong> anteriores ao ajuizamento da ação. Buscar orientação jurídica o quanto antes ajuda a preservar provas e documentos importantes.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =========================================================
+         9. RODAPÉ INSTITUCIONAL COM "FUNDO COM CONTATO BORDO"
+            + BARRA DUPLA OFICIAL (MARROM CAFÉ + DOURADO + BLOCO BRANCO)
+         ========================================================= -->
+    <footer id="contato" class="relative overflow-hidden border-t-2 border-gold-500">
+        <!-- Painel de Encerramento com FUNDO COM CONTATO BORDO -->
+        <div class="banner-contato-bordo text-linen-50 py-14 sm:py-16 border-b border-gold-500/40">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col lg:flex-row items-center justify-between gap-8">
+                <div class="text-center lg:text-left max-w-xl space-y-3">
+                    <span class="inline-block px-3.5 py-1 rounded-full bg-bordeaux-900/90 border border-gold-500/60 text-gold-300 text-xs font-bold uppercase tracking-[0.20em]">
+                        Atendimento Personalizado
+                    </span>
+                    <h2 class="font-serif text-2xl sm:text-3xl font-bold text-white leading-tight">
+                        Pronta para ouvir o seu caso e orientar seus próximos passos com segurança.
+                    </h2>
+                    <p class="text-sm sm:text-base text-linen-200">
+                        Entre em contato pelos canais oficiais abaixo para agendar sua consulta jurídica.
+                    </p>
+                </div>
+
+                <div class="flex flex-wrap items-center justify-center gap-3.5">
+                    <a href="https://wa.me/5588996412213?text=Ol%C3%A1%2C%20Dra.%20Diana%20Saraiva!%20Gostaria%20de%20agendar%20uma%20consulta%20jur%C3%ADdica." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2.5 bg-emerald-700 hover:bg-emerald-800 text-white font-bold px-6 py-4 rounded-xl border border-gold-400/50 shadow-lg transition-all text-sm">
+                        <i data-lucide="message-circle" class="w-5 h-5"></i>
+                        <span>WhatsApp (88) 99641-2213</span>
+                    </a>
+                    <a href="https://www.instagram.com/dianasaraivaa/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2.5 bg-white hover:bg-gold-500 text-coffee-950 font-bold px-6 py-4 rounded-xl border border-gold-500 shadow-lg transition-all text-sm">
+                        <i data-lucide="instagram" class="w-5 h-5 text-bordeaux-900"></i>
+                        <span>@DianaSaraivaa</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Barra Oficial da Papelaria (Marrom Café + Faixa Dourada + Bloco Curvo Branco) -->
+        <div class="relative bg-coffee-900">
+            <div class="max-w-7xl mx-auto">
+                <div class="grid grid-cols-1 lg:grid-cols-12 items-stretch">
+                    
+                    <!-- Lado Esquerdo: Duas Faixas Horizontais Oficiais -->
+                    <div class="lg:col-span-8 flex flex-col justify-between">
+                        <!-- Faixa Superior Marrom Café Escuro (#2A1F14) -->
+                        <div class="bg-coffee-900 text-white px-6 sm:px-10 py-5 flex flex-wrap items-center gap-5 sm:gap-8">
+                            <a href="https://wa.me/5588996412213?text=Ol%C3%A1%2C%20Dra.%20Diana%20Saraiva!%20Gostaria%20de%20agendar%20uma%20consulta%20jur%C3%ADdica." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2.5 text-emerald-300 hover:text-emerald-200 transition-colors text-base font-semibold">
+                                <span class="w-9 h-9 rounded-lg bg-emerald-700/40 border border-emerald-400/40 flex items-center justify-center shrink-0">
+                                    <svg viewBox="0 0 32 32" class="w-5 h-5 fill-current text-emerald-300" aria-hidden="true">
+                                        <path d="M16.004 3.2c-7.06 0-12.8 5.74-12.8 12.8 0 2.256.59 4.458 1.71 6.398L3.1 28.8l6.58-1.726A12.74 12.74 0 0 0 16.004 28.8c7.06 0 12.8-5.74 12.8-12.8s-5.74-12.8-12.8-12.8zm0 23.438c-1.914 0-3.79-.514-5.426-1.486l-.39-.23-3.904 1.024 1.042-3.806-.254-.404a10.602 10.602 0 0 1-1.63-5.736c0-5.868 4.774-10.642 10.642-10.642 2.842 0 5.514 1.108 7.524 3.118a10.573 10.573 0 0 1 3.118 7.524c0 5.868-4.774 10.638-10.642 10.638zm5.838-7.972c-.32-.16-1.892-.934-2.186-1.04-.294-.106-.508-.16-.72.16-.214.32-.826 1.04-1.014 1.254-.186.214-.374.24-.694.08-.32-.16-1.35-.498-2.572-1.588-.95-.848-1.592-1.896-1.778-2.216-.186-.32-.02-.494.14-.654.144-.144.32-.374.48-.56.16-.186.214-.32.32-.534.106-.214.054-.4-.026-.56-.08-.16-.72-1.734-.986-2.374-.26-.624-.524-.54-.72-.55l-.614-.01c-.214 0-.56.08-.854.4-.294.32-1.12 1.094-1.12 2.668 0 1.574 1.146 3.094 1.306 3.308.16.214 2.256 3.444 5.466 4.83.764.33 1.36.526 1.824.674.766.244 1.464.21 2.016.126.616-.092 1.892-.774 2.158-1.52.266-.748.266-1.388.186-1.52-.08-.134-.294-.214-.614-.374z"/>
+                                    </svg>
+                                </span>
+                                <span>(88) 99641-2213</span>
+                            </a>
+                            <a href="https://www.instagram.com/dianasaraivaa/" target="_blank" rel="noopener noreferrer" aria-label="Instagram @DianaSaraivaa" class="inline-flex items-center gap-2.5 hover:text-gold-300 transition-colors text-base font-medium">
+                                <span class="w-9 h-9 rounded-lg bg-gradient-to-tr from-[#F58529] via-[#DD2A7B] to-[#8134AF] border border-white/25 flex items-center justify-center shrink-0 shadow-xs">
+                                    <svg viewBox="0 0 24 24" class="w-5 h-5 fill-current text-white" aria-hidden="true">
+                                        <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                                    </svg>
+                                </span>
+                                <span>@DianaSaraivaa</span>
+                            </a>
+                            <a href="https://www.facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook Diana Saraiva" class="inline-flex items-center gap-2.5 hover:text-gold-300 transition-colors text-base font-medium">
+                                <span class="w-9 h-9 rounded-lg bg-[#1877F2] border border-white/25 flex items-center justify-center shrink-0 shadow-xs">
+                                    <svg viewBox="0 0 24 24" class="w-5 h-5 fill-current text-white" aria-hidden="true">
+                                        <path d="M22.675 0h-21.35c-.732 0-1.325.593-1.325 1.325v21.351c0 .731.593 1.324 1.325 1.324h11.495v-9.294h-3.128v-3.622h3.128v-2.671c0-3.1 1.893-4.788 4.659-4.788 1.325 0 2.463.099 2.795.143v3.24l-1.918.001c-1.504 0-1.795.715-1.795 1.763v2.313h3.587l-.467 3.622h-3.12v9.293h6.116c.73 0 1.323-.593 1.323-1.325v-21.35c0-.732-.593-1.325-1.325-1.325z"/>
+                                    </svg>
+                                </span>
+                                <span>Diana Saraiva</span>
+                            </a>
+                        </div>
+
+                        <!-- Faixa Inferior Dourado Ocre (#B09464) -->
+                        <div class="bg-gold-500 text-coffee-950 px-6 sm:px-10 py-5 flex flex-wrap items-center justify-between gap-4">
+                            <a href="mailto:diana.saraiva@outlook.com" class="inline-flex items-center gap-3 text-base sm:text-lg font-bold hover:underline">
+                                <i data-lucide="mail" class="w-5 h-5 text-coffee-950"></i>
+                                <span>diana.saraiva@outlook.com</span>
+                            </a>
+                            <a href="https://wa.me/5588996412213?text=Ol%C3%A1%2C%20Dra.%20Diana%20Saraiva!%20Gostaria%20de%20agendar%20uma%20consulta%20jur%C3%ADdica." target="_blank" rel="noopener noreferrer" class="text-xs font-bold uppercase tracking-wider px-4 py-2 rounded-xl bg-bordeaux-900 text-gold-200 hover:bg-coffee-900 transition-colors shadow-xs">
+                                Agendar pelo WhatsApp
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Lado Direito: Bloco Branco Arredondado com Monograma DS e Assinatura -->
+                    <div class="lg:col-span-4 bg-white text-coffee-900 px-8 py-7 flex flex-col items-center justify-center text-center border-t-4 lg:border-t-0 lg:border-l-4 border-coffee-900 lg:rounded-tl-[3.5rem] shadow-inner">
+                        <div class="w-16 h-16 mb-2 flex items-center justify-center">
+                            <svg viewBox="0 0 120 120" class="w-full h-full" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Monograma Oficial Diana Saraiva">
+                                <rect x="20" y="42" width="22" height="4" rx="1.5" fill="#B09464"/>
+                                <rect x="23" y="48" width="3.5" height="44" rx="1" fill="#B09464"/>
+                                <rect x="29.2" y="48" width="3.5" height="44" rx="1" fill="#B09464"/>
+                                <rect x="35.5" y="48" width="3.5" height="44" rx="1" fill="#B09464"/>
+                                <rect x="19" y="94" width="24" height="4.5" rx="2" fill="#B09464"/>
+                                <path d="M21 29 C21 36.5, 41 36.5, 41 29 Z" fill="#B09464"/>
+                                <path d="M77 29 C77 36.5, 97 36.5, 97 29 Z" fill="#B09464"/>
+                                <path d="M21 29 C21 13, 56 12, 68 35 C78 54, 71 96, 39 96" stroke="#B09464" stroke-width="6.5" stroke-linecap="round"/>
+                                <path d="M97 29 C97 13, 62 12, 53 33 C45 51, 95 57, 94 78 C93 95, 67 101, 53 92" stroke="#8F7549" stroke-width="6" stroke-linecap="round"/>
+                            </svg>
+                        </div>
+                        <span class="font-display text-2xl sm:text-3xl font-bold text-coffee-900 leading-none">
+                            Diana Saraiva
+                        </span>
+                        <span class="text-[10px] uppercase tracking-[0.20em] text-coffee-800 font-semibold mt-1.5">
+                            ADVOCACIA E CONSULTORIA JURÍDICA
+                        </span>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+        <!-- Aviso Ético OAB (Provimento 205/2021) e Direitos Autorais -->
+        <div class="bg-coffee-950 text-linen-300/80 py-8 text-xs border-t border-gold-500/20">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-4">
+                <div class="p-4 sm:p-5 rounded-2xl bg-white/5 border border-gold-500/25 leading-relaxed flex flex-col sm:flex-row items-start sm:items-center gap-4">
+                    <!-- Emblema Oficial da OAB em Cores Originais -->
+                    <div class="w-12 h-12 rounded-2xl bg-white border-2 border-gold-500 flex items-center justify-center shrink-0 shadow-md" title="Ordem dos Advogados do Brasil (OAB)">
+                        <svg viewBox="0 0 64 64" class="w-9 h-9" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Emblema Oficial da Ordem dos Advogados do Brasil">
+                            <!-- Ramos de Louro Verdes Laterais -->
+                            <path d="M15 47 C9 41, 8 30, 12 20 M15 47 C19 52, 25 55, 32 57" stroke="#15803D" stroke-width="2.2" stroke-linecap="round"/>
+                            <path d="M49 47 C55 41, 56 30, 52 20 M49 47 C45 52, 39 55, 32 57" stroke="#15803D" stroke-width="2.2" stroke-linecap="round"/>
+                            <!-- Folhas dos Ramos Verdes -->
+                            <ellipse cx="10.5" cy="36" rx="2.1" ry="3.8" transform="rotate(-25 10.5 36)" fill="#16A34A"/>
+                            <ellipse cx="10.5" cy="27" rx="2.1" ry="3.8" transform="rotate(-10 10.5 27)" fill="#16A34A"/>
+                            <ellipse cx="14" cy="44" rx="2.1" ry="3.8" transform="rotate(-42 14 44)" fill="#15803D"/>
+                            <ellipse cx="53.5" cy="36" rx="2.1" ry="3.8" transform="rotate(25 53.5 36)" fill="#16A34A"/>
+                            <ellipse cx="53.5" cy="27" rx="2.1" ry="3.8" transform="rotate(10 53.5 27)" fill="#16A34A"/>
+                            <ellipse cx="50" cy="44" rx="2.1" ry="3.8" transform="rotate(42 50 44)" fill="#15803D"/>
+                            <!-- Escudo Heráldico Vermelho com Borda Dourada -->
+                            <path d="M18 13 H46 V32 C46 43, 39 49, 32 52 C25 49, 18 43, 18 32 Z" fill="#B91C1C" stroke="#D4AF37" stroke-width="2.5"/>
+                            <!-- Haste e Travessão da Balança Dourada -->
+                            <line x1="32" y1="16.5" x2="32" y2="35" stroke="#FACC15" stroke-width="2.2" stroke-linecap="round"/>
+                            <line x1="22" y1="21" x2="42" y2="21" stroke="#FACC15" stroke-width="2.2" stroke-linecap="round"/>
+                            <!-- Pratos da Balança Dourada -->
+                            <path d="M22 21 L19.5 27 H24.5 Z" stroke="#FDE047" stroke-width="1.2" fill="none"/>
+                            <path d="M19 27 C19 29.4, 25 29.4, 25 27 Z" fill="#FACC15"/>
+                            <path d="M42 21 L39.5 27 H44.5 Z" stroke="#FDE047" stroke-width="1.2" fill="none"/>
+                            <path d="M39 27 C39 29.4, 45 29.4, 45 27 Z" fill="#FACC15"/>
+                            <!-- Livro Aberto da Lei Branco com Detalhe Azul na Base -->
+                            <path d="M23 36 Q27.5 34.5 32 36.5 Q36.5 34.5 41 36 V42 Q36.5 40.2 32 42.2 Q27.5 40.2 23 42 Z" fill="#FFFFFF" stroke="#1D4ED8" stroke-width="1.2"/>
+                        </svg>
+                    </div>
+                    <div>
+                        <strong class="text-gold-300">Aviso Ético (Provimento 205/2021 da OAB):</strong> Este portal possui caráter exclusivamente informativo e institucional, em estrita conformidade com o Código de Ética e Disciplina da Ordem dos Advogados do Brasil (OAB). As informações disponibilizadas não representam promessa de resultado nem substituem uma consulta jurídica individualizada.
+                    </div>
+                </div>
+                <div class="flex flex-col sm:flex-row items-center justify-between gap-2 text-linen-400/70">
+                    <p>&copy; <span id="current-year">2026</span> Diana Saraiva — Advocacia e Consultoria Jurídica. Todos os direitos reservados.</p>
+                    <p>@DianaSaraivaa &bull; @dianasaraivaadv</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- =========================================================
+         BOTÃO FLUTUANTE DE WHATSAPP OFICIAL (88) 99641-2213
+         ========================================================= -->
+    <a href="https://wa.me/5588996412213?text=Ol%C3%A1%2C%20Dra.%20Diana%20Saraiva!%20Gostaria%20de%20agendar%20uma%20consulta%20jur%C3%ADdica." target="_blank" rel="noopener noreferrer" aria-label="Conversar pelo WhatsApp (88) 99641-2213" title="WhatsApp (88) 99641-2213" class="float-pulse fixed bottom-6 right-6 z-40 w-14 h-14 rounded-full bg-emerald-700 hover:bg-emerald-800 border-2 border-gold-400 text-white shadow-2xl flex items-center justify-center transition-transform hover:scale-105">
+        <svg viewBox="0 0 32 32" class="w-7 h-7 fill-current" aria-hidden="true">
+            <path d="M16.004 3.2c-7.06 0-12.8 5.74-12.8 12.8 0 2.256.59 4.458 1.71 6.398L3.1 28.8l6.58-1.726A12.74 12.74 0 0 0 16.004 28.8c7.06 0 12.8-5.74 12.8-12.8s-5.74-12.8-12.8-12.8zm0 23.438c-1.914 0-3.79-.514-5.426-1.486l-.39-.23-3.904 1.024 1.042-3.806-.254-.404a10.602 10.602 0 0 1-1.63-5.736c0-5.868 4.774-10.642 10.642-10.642 2.842 0 5.514 1.108 7.524 3.118a10.573 10.573 0 0 1 3.118 7.524c0 5.868-4.774 10.638-10.642 10.638zm5.838-7.972c-.32-.16-1.892-.934-2.186-1.04-.294-.106-.508-.16-.72.16-.214.32-.826 1.04-1.014 1.254-.186.214-.374.24-.694.08-.32-.16-1.35-.498-2.572-1.588-.95-.848-1.592-1.896-1.778-2.216-.186-.32-.02-.494.14-.654.144-.144.32-.374.48-.56.16-.186.214-.32.32-.534.106-.214.054-.4-.026-.56-.08-.16-.72-1.734-.986-2.374-.26-.624-.524-.54-.72-.55l-.614-.01c-.214 0-.56.08-.854.4-.294.32-1.12 1.094-1.12 2.668 0 1.574 1.146 3.094 1.306 3.308.16.214 2.256 3.444 5.466 4.83.764.33 1.36.526 1.824.674.766.244 1.464.21 2.016.126.616-.092 1.892-.774 2.158-1.52.266-.748.266-1.388.186-1.52-.08-.134-.294-.214-.614-.374z"/>
+        </svg>
+    </a>
+
+    <!-- Toast de Notificação Visual (Substitui alert()) -->
+    <div id="toast-notification" class="fixed bottom-24 right-6 z-50 hidden max-w-xs bg-coffee-900 text-white px-4 py-3 rounded-xl shadow-xl border border-gold-500/60 text-xs sm:text-sm flex items-center gap-2.5">
+        <i data-lucide="check-circle" class="w-4 h-4 text-gold-400 shrink-0"></i>
+        <span id="toast-text">Mensagem copiada!</span>
+    </div>
+
+    <!-- =========================================================
+         JAVASCRIPT INTERATIVO
+         ========================================================= -->
+    <script>
+        const topicsByArea = {
+            'Direito Trabalhista': [
+                'Rescisão Indireta',
+                'Verbas Rescisórias e Cálculo de Acerto',
+                'Horas Extras e Intervalo Intrajornada',
+                'Vínculo Empregatício sem Carteira Assinada',
+                'Assédio Moral e Danos Morais no Trabalho',
+                'Acidente de Trabalho e Doença Ocupacional',
+                'Análise Geral em Direito Trabalhista'
+            ],
+            'Direito Previdenciário': [
+                'Aposentadorias (Idade, Tempo, Especial e Rural)',
+                'Auxílio-Doença e Benefício por Incapacidade',
+                'BPC/LOAS (Idoso e Pessoa com Deficiência)',
+                'Pensão por Morte',
+                'Revisão de Benefícios e Cálculo de CNIS',
+                'Salário-Maternidade (Urbano e Rural)',
+                'Análise Geral em Direito Previdenciário / INSS'
+            ]
+        };
+
+        let selectedArea = 'Direito Trabalhista';
+
+        function initPlatform() {
+            if (window.__dianaPlatformInitialized) return;
+            window.__dianaPlatformInitialized = true;
+
+            if (typeof lucide !== 'undefined') {
+                lucide.createIcons();
+            }
+
+            const yearEl = document.getElementById('current-year');
+            if (yearEl) {
+                yearEl.textContent = new Date().getFullYear();
+            }
+
+            // 1. Menu Mobile Toggle
+            const mobileBtn = document.getElementById('mobile-menu-btn');
+            const mobileMenu = document.getElementById('mobile-menu');
+            const mobileLinks = document.querySelectorAll('.mobile-link');
+
+            if (mobileBtn && mobileMenu) {
+                mobileBtn.addEventListener('click', () => {
+                    mobileMenu.classList.toggle('hidden');
+                });
+            }
+
+            mobileLinks.forEach(link => {
+                link.addEventListener('click', () => {
+                    if (mobileMenu) mobileMenu.classList.add('hidden');
+                });
+            });
+
+            // 2. Elementos do Widget de Triagem
+            const areaButtons = document.querySelectorAll('.area-btn');
+            const topicSelect = document.getElementById('specific-topic');
+            const clientNameInput = document.getElementById('client-name');
+            const clientLocationInput = document.getElementById('client-location');
+            const preferredChannelSelect = document.getElementById('preferred-channel');
+            const clientDetailsInput = document.getElementById('client-details');
+            const messagePreview = document.getElementById('message-preview');
+            const triageForm = document.getElementById('triage-form');
+            const triageFeedback = document.getElementById('triage-feedback');
+
+            function populateTopics(area, preselectTopic = null) {
+                selectedArea = area;
+                const list = topicsByArea[area] || [];
+                topicSelect.innerHTML = '';
+
+                list.forEach(item => {
+                    const opt = document.createElement('option');
+                    opt.value = item;
+                    opt.textContent = item;
+                    topicSelect.appendChild(opt);
+                });
+
+                if (preselectTopic) {
+                    const exists = Array.from(topicSelect.options).some(o => o.value === preselectTopic);
+                    if (!exists) {
+                        const customOpt = document.createElement('option');
+                        customOpt.value = preselectTopic;
+                        customOpt.textContent = preselectTopic;
+                        topicSelect.appendChild(customOpt);
+                    }
+                    topicSelect.value = preselectTopic;
+                }
+
+                areaButtons.forEach(btn => {
+                    const isMatch = btn.getAttribute('data-area') === area;
+                    if (isMatch) {
+                        btn.classList.remove('border-linen-300', 'bg-white', 'text-coffee-900');
+                        btn.classList.add('border-bordeaux-900', 'bg-bordeaux-900', 'text-white', 'shadow-sm');
+                        btn.querySelector('span:last-child').classList.remove('text-coffee-700');
+                        btn.querySelector('span:last-child').classList.add('text-linen-200');
+                    } else {
+                        btn.classList.remove('border-bordeaux-900', 'bg-bordeaux-900', 'text-white', 'shadow-sm');
+                        btn.classList.add('border-linen-300', 'bg-white', 'text-coffee-900');
+                        btn.querySelector('span:last-child').classList.remove('text-linen-200');
+                        btn.querySelector('span:last-child').classList.add('text-coffee-700');
+                    }
+                });
+
+                updateMessagePreview();
+            }
+
+            function updateMessagePreview() {
+                const name = clientNameInput.value.trim() || '[Seu Nome]';
+                const location = clientLocationInput.value.trim() || '[Sua Cidade/Estado]';
+                const topic = topicSelect.value;
+                const channel = preferredChannelSelect.value;
+                const details = clientDetailsInput.value.trim();
+
+                let msg = `Olá, Dra. Diana Saraiva! Tudo bem?\n`;
+                msg += `Meu nome é ${name}, falo de ${location}, e gostaria de agendar uma consulta jurídica.\n\n`;
+                msg += `• Área: ${selectedArea}\n`;
+                msg += `• Subtema: ${topic}\n`;
+                msg += `• Modalidade: ${channel}`;
+
+                if (details) {
+                    msg += `\n• Resumo do caso: ${details}`;
+                }
+
+                msg += `\n\nAguardo orientações sobre a disponibilidade de horários. Muito obrigado(a)!`;
+                messagePreview.textContent = msg;
+            }
+
+            areaButtons.forEach(btn => {
+                btn.addEventListener('click', () => {
+                    populateTopics(btn.getAttribute('data-area'));
+                });
+            });
+
+            [topicSelect, preferredChannelSelect].forEach(el => {
+                el.addEventListener('change', updateMessagePreview);
+            });
+
+            [clientNameInput, clientLocationInput, clientDetailsInput].forEach(el => {
+                el.addEventListener('input', updateMessagePreview);
+            });
+
+            function showToast(text) {
+                const toast = document.getElementById('toast-notification');
+                const toastText = document.getElementById('toast-text');
+                toastText.textContent = text;
+                toast.classList.remove('hidden');
+                setTimeout(() => {
+                    toast.classList.add('hidden');
+                }, 3600);
+            }
+
+            function copyTextToClipboard(text) {
+                const textArea = document.createElement('textarea');
+                textArea.value = text;
+                textArea.style.position = 'fixed';
+                textArea.style.left = '-9999px';
+                document.body.appendChild(textArea);
+                textArea.focus();
+                textArea.select();
+                try {
+                    document.execCommand('copy');
+                    showToast('Mensagem copiada! Pronto para colar e enviar.');
+                } catch (err) {
+                    if (navigator.clipboard) {
+                        navigator.clipboard.writeText(text).then(() => {
+                            showToast('Mensagem copiada! Pronto para colar e enviar.');
+                        });
+                    }
+                }
+                document.body.removeChild(textArea);
+            }
+
+            const copyMsgBtn = document.getElementById('copy-msg-btn');
+            if (copyMsgBtn && messagePreview) {
+                copyMsgBtn.addEventListener('click', () => {
+                    copyTextToClipboard(messagePreview.textContent);
+                });
+            }
+
+            const copyOnlyBtn = document.getElementById('copy-only-btn');
+            if (copyOnlyBtn && messagePreview) {
+                copyOnlyBtn.addEventListener('click', () => {
+                    updateMessagePreview();
+                    copyTextToClipboard(messagePreview.textContent);
+                    if (triageFeedback) triageFeedback.classList.remove('hidden');
+                });
+            }
+
+            if (triageForm && messagePreview) {
+                triageForm.addEventListener('submit', (e) => {
+                    e.preventDefault();
+                    updateMessagePreview();
+                    const finalMsg = messagePreview.textContent;
+                    copyTextToClipboard(finalMsg);
+                    if (triageFeedback) triageFeedback.classList.remove('hidden');
+
+                    const encodedMsg = encodeURIComponent(finalMsg);
+                    window.open(`https://wa.me/5588996412213?text=${encodedMsg}`, '_blank', 'noopener,noreferrer');
+                });
+            }
+
+            const sendEmailBtn = document.getElementById('send-email-btn');
+            if (sendEmailBtn && messagePreview) {
+                sendEmailBtn.addEventListener('click', () => {
+                    updateMessagePreview();
+                    const finalMsg = messagePreview.textContent;
+                    copyTextToClipboard(finalMsg);
+                    if (triageFeedback) triageFeedback.classList.remove('hidden');
+
+                    const subject = encodeURIComponent(`Consulta Jurídica — ${selectedArea} (${clientNameInput.value.trim() || 'Novo Contato'})`);
+                    const body = encodeURIComponent(finalMsg);
+                    window.location.href = `mailto:diana.saraiva@outlook.com?subject=${subject}&body=${body}`;
+                });
+            }
+
+            window.selectTopicFromCard = function(topicName, areaCategory) {
+                populateTopics(areaCategory, topicName);
+                const triageSection = document.getElementById('triagem');
+                triageSection.scrollIntoView({ behavior: 'smooth' });
+                setTimeout(() => {
+                    clientNameInput.focus();
+                }, 600);
+            };
+
+            populateTopics('Direito Trabalhista');
+
+            // 3. Acordeão FAQ
+            const faqContainer = document.getElementById('faq-accordion') || document;
+            faqContainer.addEventListener('click', (event) => {
+                const trigger = event.target.closest('.faq-trigger');
+                if (!trigger) return;
+
+                const currentItem = trigger.closest('.faq-item');
+                if (!currentItem) return;
+
+                const isCurrentlyOpen = currentItem.classList.contains('active');
+
+                document.querySelectorAll('.faq-item').forEach(item => {
+                    item.classList.remove('active');
+                    const btn = item.querySelector('.faq-trigger');
+                    if (btn) btn.setAttribute('aria-expanded', 'false');
+                });
+
+                if (!isCurrentlyOpen) {
+                    currentItem.classList.add('active');
+                    trigger.setAttribute('aria-expanded', 'true');
+                }
+            });
+        }
+
+        if (document.readyState === 'loading') {
+            document.addEventListener('DOMContentLoaded', initPlatform);
+        } else {
+            initPlatform();
+        }
+    </script>
+</body>
+</html>
