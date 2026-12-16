@@ -841,6 +841,50 @@
 
                     <!-- Botões de Envio Oficial (WhatsApp Principal, E-mail & Cópia) -->
                     <div class="space-y-3 pt-1">
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+                            <button type="submit" class="w-full py-4 px-6 rounded-xl bg-emerald-700 hover:bg-emerald-800 text-white font-bold text-sm sm:text-base flex items-center justify-center gap-2.5 shadow-lg transition-all transform hover:-translate-y-0.5">
+                                <i data-lucide="message-circle" class="w-5 h-5 text-white"></i>
+                                <span>Enviar no WhatsApp (88) 99641-2213</span>
+                            </button>
+
+                            <button type="button" id="send-email-btn" class="w-full py-4 px-6 rounded-xl bg-bordeaux-900 hover:bg-bordeaux-800 text-white font-bold text-sm sm:text-base flex items-center justify-center gap-2.5 border border-gold-500/40 shadow-md transition-all">
+                                <i data-lucide="mail" class="w-5 h-5 text-gold-400"></i>
+                                <span>Enviar por E-mail Oficial</span>
+                            </button>
+                        </div>
+
+                        <button type="button" id="copy-only-btn" class="w-full py-3 px-5 rounded-xl bg-white hover:bg-linen-200 text-coffee-900 border border-linen-300 font-semibold text-xs sm:text-sm flex items-center justify-center gap-2 transition-colors">
+                            <i data-lucide="clipboard-check" class="w-4 h-4 text-bordeaux-900"></i>
+                            <span>Apenas Copiar Mensagem Estruturada</span>
+                        </button>
+
+                        <div id="triage-feedback" class="hidden p-4 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-900 text-xs sm:text-sm flex items-center gap-2.5">
+                            <i data-lucide="check-circle-2" class="w-5 h-5 text-emerald-700 shrink-0"></i>
+                            <span>Mensagem estruturada copiada com sucesso! Caso o aplicativo não abra automaticamente, basta colar no WhatsApp <strong>(88) 99641-2213</strong> ou no e-mail <strong>diana.saraiva@outlook.com</strong>.</span>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- =========================================================
+         7. PERGUNTAS FREQUENTES (FAQ ACORDEÃO)
+         ========================================================= -->
+    <section id="faq" class="py-20 lg:py-28 letterhead-section">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-14">
+                <div class="letterhead-card inline-block px-7 py-5 rounded-3xl border border-gold-500/30 shadow-soft space-y-2">
+                    <span class="text-xs font-bold uppercase tracking-[0.22em] text-gold-700">Esclarecimentos</span>
+                    <h2 class="font-serif text-3xl sm:text-4xl font-bold text-coffee-900">
+                        Dúvidas Frequentes
+                    </h2>
+                    <p class="text-coffee-700 text-base">
+                        Respostas objetivas sobre consultas online/presenciais, documentos necessários e análise de direitos.
+                    </p>
+                </div>
+            </div>
+
             <div class="space-y-4" id="faq-accordion">
                 <!-- FAQ 1 -->
                 <div class="faq-item active letterhead-card rounded-2xl border border-gold-500/40 shadow-xs overflow-hidden transition-colors">
@@ -948,79 +992,6 @@
     </section>
 
     <!-- =========================================================
-         7. PERGUNTAS FREQUENTES (FAQ ACORDEÃO)
-         ========================================================= -->
-    <section id="faq" class="py-20 lg:py-28 letterhead-section">
-        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center max-w-2xl mx-auto mb-14">
-                <div class="letterhead-card inline-block px-7 py-5 rounded-3xl border border-gold-500/30 shadow-soft space-y-2">
-                    <span class="text-xs font-bold uppercase tracking-[0.22em] text-gold-700">Esclarecimentos</span>
-                    <h2 class="font-serif text-3xl sm:text-4xl font-bold text-coffee-900">
-                        Dúvidas Frequentes
-                    </h2>
-                    <p class="text-coffee-700 text-base">
-                        Respostas objetivas sobre consultas online/presenciais, documentos necessários e análise de direitos.
-                    </p>
-                </div>
-            </div>
-
-            <div class="space-y-4">
-                <!-- FAQ 1 -->
-                <div class="faq-item active letterhead-card rounded-2xl border border-gold-500/35 shadow-xs overflow-hidden">
-                    <button type="button" class="faq-trigger w-full px-6 py-5 text-left flex items-center justify-between gap-4 font-serif font-bold text-lg text-coffee-900 hover:text-bordeaux-900 transition-colors">
-                        <span>Posso realizar minha consulta de forma 100% online ou presencial?</span>
-                        <i data-lucide="chevron-down" class="faq-icon w-5 h-5 text-gold-600 shrink-0"></i>
-                    </button>
-                    <div class="faq-content">
-                        <div class="faq-inner px-6 pb-5 text-coffee-700 text-sm sm:text-base leading-relaxed border-t border-linen-300/70 pt-4">
-                            Sim. Realizamos atendimentos presenciais com horário agendado e também consultas 100% online por videochamada, com total sigilo e praticidade. Tanto os requerimentos administrativos no INSS quanto os processos na Justiça do Trabalho são digitais, permitindo acompanhar seu caso com segurança onde você estiver.
-                        </div>
-                    </div>
-                </div>
-
-                <!-- FAQ 2 -->
-                <div class="faq-item letterhead-card rounded-2xl border border-gold-500/35 shadow-xs overflow-hidden">
-                    <button type="button" class="faq-trigger w-full px-6 py-5 text-left flex items-center justify-between gap-4 font-serif font-bold text-lg text-coffee-900 hover:text-bordeaux-900 transition-colors">
-                        <span>Quais documentos são necessários para a primeira análise jurídica?</span>
-                        <i data-lucide="chevron-down" class="faq-icon w-5 h-5 text-gold-600 shrink-0"></i>
-                    </button>
-                    <div class="faq-content">
-                        <div class="faq-inner px-6 pb-5 text-coffee-700 text-sm sm:text-base leading-relaxed border-t border-linen-300/70 pt-4">
-                            Na primeira conversa, não se preocupe se ainda não tiver toda a documentação reunida. Para <strong>Direito Trabalhista</strong>, são úteis: documento pessoal, Carteira de Trabalho (física ou digital), termo de rescisão, contracheques e comprovantes da relação de trabalho. Para <strong>Direito Previdenciário</strong>: documento pessoal, acesso ao portal <em>Meu INSS</em>, laudos médicos atualizados (em casos de incapacidade ou BPC/LOAS) e carta de indeferimento, se já tiver feito pedido.
-                        </div>
-                    </div>
-                </div>
-
-                <!-- FAQ 3 -->
-                <div class="faq-item letterhead-card rounded-2xl border border-gold-500/35 shadow-xs overflow-hidden">
-                    <button type="button" class="faq-trigger w-full px-6 py-5 text-left flex items-center justify-between gap-4 font-serif font-bold text-lg text-coffee-900 hover:text-bordeaux-900 transition-colors">
-                        <span>Meu benefício foi negado pelo INSS. Vale a pena analisar o caso?</span>
-                        <i data-lucide="chevron-down" class="faq-icon w-5 h-5 text-gold-600 shrink-0"></i>
-                    </button>
-                    <div class="faq-content">
-                        <div class="faq-inner px-6 pb-5 text-coffee-700 text-sm sm:text-base leading-relaxed border-t border-linen-300/70 pt-4">
-                            Sim. É muito comum o INSS indeferir pedidos por falhas na leitura do histórico contributivo (CNIS), ausência de documentação específica ou avaliação pericial incompleta. Analisamos o processo administrativo para identificar o motivo da negativa e atuar pelo reconhecimento do benefício, inclusive buscando parcelas atrasadas desde a data do requerimento.
-                        </div>
-                    </div>
-                </div>
-
-                <!-- FAQ 4 -->
-                <div class="faq-item letterhead-card rounded-2xl border border-gold-500/35 shadow-xs overflow-hidden">
-                    <button type="button" class="faq-trigger w-full px-6 py-5 text-left flex items-center justify-between gap-4 font-serif font-bold text-lg text-coffee-900 hover:text-bordeaux-900 transition-colors">
-                        <span>Qual o prazo legal para buscar direitos trabalhistas após sair da empresa?</span>
-                        <i data-lucide="chevron-down" class="faq-icon w-5 h-5 text-gold-600 shrink-0"></i>
-                    </button>
-                    <div class="faq-content">
-                        <div class="faq-inner px-6 pb-5 text-coffee-700 text-sm sm:text-base leading-relaxed border-t border-linen-300/70 pt-4">
-                            O trabalhador possui o prazo de até <strong>2 anos</strong> contados do encerramento do contrato de trabalho para ingressar com reclamação trabalhista, podendo pleitear os direitos referentes aos últimos <strong>5 anos</strong> anteriores ao ajuizamento da ação. Buscar orientação jurídica o quanto antes ajuda a preservar provas e documentos importantes.
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- =========================================================
          8. RODAPÉ INSTITUCIONAL NO ESTILO DO PAPEL TIMBRADO OFICIAL
             (Barra Marrom Café #2A1F14 + Faixa Dourada #B09464 + Bloco Curvo Branco)
          ========================================================= -->
@@ -1035,20 +1006,26 @@
                         <!-- Faixa Superior Marrom Café Escuro (#2A1F14) com WhatsApp, Instagram e Facebook -->
                         <div class="bg-coffee-900 text-white px-6 sm:px-10 py-5 flex flex-wrap items-center gap-5 sm:gap-8">
                             <a href="https://wa.me/5588996412213?text=Ol%C3%A1%2C%20Dra.%20Diana%20Saraiva!%20Gostaria%20de%20agendar%20uma%20consulta%20jur%C3%ADdica." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2.5 text-emerald-300 hover:text-emerald-200 transition-colors text-base font-semibold">
-                                <span class="w-8 h-8 rounded-lg bg-emerald-700/40 border border-emerald-400/40 flex items-center justify-center">
-                                    <i data-lucide="message-circle" class="w-4 h-4 text-emerald-300"></i>
+                                <span class="w-9 h-9 rounded-lg bg-emerald-700/40 border border-emerald-400/40 flex items-center justify-center shrink-0">
+                                    <svg viewBox="0 0 32 32" class="w-5 h-5 fill-current text-emerald-300" aria-hidden="true">
+                                        <path d="M16.004 3.2c-7.06 0-12.8 5.74-12.8 12.8 0 2.256.59 4.458 1.71 6.398L3.1 28.8l6.58-1.726A12.74 12.74 0 0 0 16.004 28.8c7.06 0 12.8-5.74 12.8-12.8s-5.74-12.8-12.8-12.8zm0 23.438c-1.914 0-3.79-.514-5.426-1.486l-.39-.23-3.904 1.024 1.042-3.806-.254-.404a10.602 10.602 0 0 1-1.63-5.736c0-5.868 4.774-10.642 10.642-10.642 2.842 0 5.514 1.108 7.524 3.118a10.573 10.573 0 0 1 3.118 7.524c0 5.868-4.774 10.638-10.642 10.638zm5.838-7.972c-.32-.16-1.892-.934-2.186-1.04-.294-.106-.508-.16-.72.16-.214.32-.826 1.04-1.014 1.254-.186.214-.374.24-.694.08-.32-.16-1.35-.498-2.572-1.588-.95-.848-1.592-1.896-1.778-2.216-.186-.32-.02-.494.14-.654.144-.144.32-.374.48-.56.16-.186.214-.32.32-.534.106-.214.054-.4-.026-.56-.08-.16-.72-1.734-.986-2.374-.26-.624-.524-.54-.72-.55l-.614-.01c-.214 0-.56.08-.854.4-.294.32-1.12 1.094-1.12 2.668 0 1.574 1.146 3.094 1.306 3.308.16.214 2.256 3.444 5.466 4.83.764.33 1.36.526 1.824.674.766.244 1.464.21 2.016.126.616-.092 1.892-.774 2.158-1.52.266-.748.266-1.388.186-1.52-.08-.134-.294-.214-.614-.374z"/>
+                                    </svg>
                                 </span>
                                 <span>(88) 99641-2213</span>
                             </a>
-                            <a href="https://www.instagram.com/dianasaraivaa/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2.5 hover:text-gold-300 transition-colors text-base font-medium">
-                                <span class="w-8 h-8 rounded-lg border border-white/30 flex items-center justify-center">
-                                    <i data-lucide="instagram" class="w-4 h-4 text-white"></i>
+                            <a href="https://www.instagram.com/dianasaraivaa/" target="_blank" rel="noopener noreferrer" aria-label="Instagram @DianaSaraivaa" class="inline-flex items-center gap-2.5 hover:text-gold-300 transition-colors text-base font-medium">
+                                <span class="w-9 h-9 rounded-lg bg-gradient-to-tr from-[#F58529] via-[#DD2A7B] to-[#8134AF] border border-white/25 flex items-center justify-center shrink-0 shadow-xs">
+                                    <svg viewBox="0 0 24 24" class="w-5 h-5 fill-current text-white" aria-hidden="true">
+                                        <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                                    </svg>
                                 </span>
                                 <span>@DianaSaraivaa</span>
                             </a>
-                            <a href="https://www.facebook.com" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2.5 hover:text-gold-300 transition-colors text-base font-medium">
-                                <span class="w-8 h-8 rounded-lg border border-white/30 flex items-center justify-center">
-                                    <i data-lucide="facebook" class="w-4 h-4 text-white"></i>
+                            <a href="https://www.facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook Diana Saraiva" class="inline-flex items-center gap-2.5 hover:text-gold-300 transition-colors text-base font-medium">
+                                <span class="w-9 h-9 rounded-lg bg-[#1877F2] border border-white/25 flex items-center justify-center shrink-0 shadow-xs">
+                                    <svg viewBox="0 0 24 24" class="w-5 h-5 fill-current text-white" aria-hidden="true">
+                                        <path d="M22.675 0h-21.35c-.732 0-1.325.593-1.325 1.325v21.351c0 .731.593 1.324 1.325 1.324h11.495v-9.294h-3.128v-3.622h3.128v-2.671c0-3.1 1.893-4.788 4.659-4.788 1.325 0 2.463.099 2.795.143v3.24l-1.918.001c-1.504 0-1.795.715-1.795 1.763v2.313h3.587l-.467 3.622h-3.12v9.293h6.116c.73 0 1.323-.593 1.323-1.325v-21.35c0-.732-.593-1.325-1.325-1.325z"/>
+                                    </svg>
                                 </span>
                                 <span>Diana Saraiva</span>
                             </a>
@@ -1288,49 +1265,65 @@
                 textArea.style.position = 'fixed';
                 textArea.style.left = '-9999px';
                 document.body.appendChild(textArea);
+                textArea.focus();
                 textArea.select();
                 try {
                     document.execCommand('copy');
-                    showToast('Mensagem copiada! Pronta para colar.');
+                    showToast('Mensagem copiada! Pronto para colar e enviar.');
                 } catch (err) {
-                    showToast('Não foi possível copiar automaticamente.');
+                    if (navigator.clipboard) {
+                        navigator.clipboard.writeText(text).then(() => {
+                            showToast('Mensagem copiada! Pronto para colar e enviar.');
+                        });
+                    }
                 }
                 document.body.removeChild(textArea);
             }
 
-            document.getElementById('copy-msg-btn').addEventListener('click', () => {
-                copyTextToClipboard(messagePreview.textContent);
-            });
+            const copyMsgBtn = document.getElementById('copy-msg-btn');
+            if (copyMsgBtn && messagePreview) {
+                copyMsgBtn.addEventListener('click', () => {
+                    copyTextToClipboard(messagePreview.textContent);
+                });
+            }
 
-            document.getElementById('copy-only-btn').addEventListener('click', () => {
-                updateMessagePreview();
-                copyTextToClipboard(messagePreview.textContent);
-                triageFeedback.classList.remove('hidden');
-            });
+            const copyOnlyBtn = document.getElementById('copy-only-btn');
+            if (copyOnlyBtn && messagePreview) {
+                copyOnlyBtn.addEventListener('click', () => {
+                    updateMessagePreview();
+                    copyTextToClipboard(messagePreview.textContent);
+                    if (triageFeedback) triageFeedback.classList.remove('hidden');
+                });
+            }
 
             // Envio Principal via WhatsApp Oficial (88) 99641-2213
-            triageForm.addEventListener('submit', (e) => {
-                e.preventDefault();
-                updateMessagePreview();
-                const finalMsg = messagePreview.textContent;
-                copyTextToClipboard(finalMsg);
-                triageFeedback.classList.remove('hidden');
+            if (triageForm && messagePreview) {
+                triageForm.addEventListener('submit', (e) => {
+                    e.preventDefault();
+                    updateMessagePreview();
+                    const finalMsg = messagePreview.textContent;
+                    copyTextToClipboard(finalMsg);
+                    if (triageFeedback) triageFeedback.classList.remove('hidden');
 
-                const encodedMsg = encodeURIComponent(finalMsg);
-                window.open(`https://wa.me/5588996412213?text=${encodedMsg}`, '_blank', 'noopener,noreferrer');
-            });
+                    const encodedMsg = encodeURIComponent(finalMsg);
+                    window.open(`https://wa.me/5588996412213?text=${encodedMsg}`, '_blank', 'noopener,noreferrer');
+                });
+            }
 
             // Envio Alternativo por E-mail Oficial (diana.saraiva@outlook.com)
-            document.getElementById('send-email-btn').addEventListener('click', () => {
-                updateMessagePreview();
-                const finalMsg = messagePreview.textContent;
-                copyTextToClipboard(finalMsg);
-                triageFeedback.classList.remove('hidden');
+            const sendEmailBtn = document.getElementById('send-email-btn');
+            if (sendEmailBtn && messagePreview) {
+                sendEmailBtn.addEventListener('click', () => {
+                    updateMessagePreview();
+                    const finalMsg = messagePreview.textContent;
+                    copyTextToClipboard(finalMsg);
+                    if (triageFeedback) triageFeedback.classList.remove('hidden');
 
-                const subject = encodeURIComponent(`Consulta Jurídica — ${selectedArea} (${clientNameInput.value.trim() || 'Novo Contato'})`);
-                const body = encodeURIComponent(finalMsg);
-                window.location.href = `mailto:diana.saraiva@outlook.com?subject=${subject}&body=${body}`;
-            });
+                    const subject = encodeURIComponent(`Consulta Jurídica — ${selectedArea} (${clientNameInput.value.trim() || 'Novo Contato'})`);
+                    const body = encodeURIComponent(finalMsg);
+                    window.location.href = `mailto:diana.saraiva@outlook.com?subject=${subject}&body=${body}`;
+                });
+            }
 
             // Expõe função global para os cartões das Áreas de Atuação
             window.selectTopicFromCard = function(topicName, areaCategory) {
