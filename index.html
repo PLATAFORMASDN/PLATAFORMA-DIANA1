@@ -118,12 +118,37 @@
             overflow: hidden;
             background-color: #FFFFFF;
             background-image: 
-                linear-gradient(90deg, rgba(255, 255, 255, 0.96) 0%, rgba(255, 255, 255, 0.85) 56%, rgba(255, 255, 255, 0.12) 100%),
+                linear-gradient(90deg, rgba(255, 255, 255, 0.96) 0%, rgba(255, 255, 255, 0.88) 52%, rgba(255, 255, 255, 0.10) 100%),
                 url('FUNDO COM CONTATO BRANCO.jpeg'),
                 url('FUNDO COM CONTATO BRANCO.jpg');
-            background-size: 100% 124%;
+            background-size: auto 116%;
             background-position: right top;
             background-repeat: no-repeat;
+        }
+        .banner-timbrado-branco::after {
+            content: '';
+            position: absolute;
+            right: 0;
+            bottom: 0;
+            width: 300px;
+            height: 64px;
+            background: linear-gradient(135deg, rgba(255, 255, 255, 0) 0%, #FFFFFF 45%);
+            pointer-events: none;
+            z-index: 1;
+        }
+        @media (max-width: 767px) {
+            .banner-timbrado-branco {
+                background-image: 
+                    linear-gradient(180deg, rgba(255, 255, 255, 0.92) 0%, rgba(255, 255, 255, 0.86) 65%, rgba(255, 255, 255, 0.92) 100%),
+                    url('FUNDO COM CONTATO BRANCO.jpeg'),
+                    url('FUNDO COM CONTATO BRANCO.jpg');
+                background-size: auto 118%;
+                background-position: right -18px top;
+            }
+            .banner-timbrado-branco::after {
+                width: 220px;
+                height: 52px;
+            }
         }
         .banner-timbrado-branco::after {
             content: '';
