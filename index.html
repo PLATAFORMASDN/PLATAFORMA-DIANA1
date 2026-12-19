@@ -125,17 +125,6 @@
             background-position: right top;
             background-repeat: no-repeat;
         }
-        .banner-timbrado-branco::after {
-            content: '';
-            position: absolute;
-            right: 0;
-            bottom: 0;
-            width: 300px;
-            height: 64px;
-            background: linear-gradient(135deg, rgba(255, 255, 255, 0) 0%, #FFFFFF 45%);
-            pointer-events: none;
-            z-index: 1;
-        }
         @media (max-width: 767px) {
             .banner-timbrado-branco {
                 background-image: 
@@ -144,10 +133,6 @@
                     url('FUNDO COM CONTATO BRANCO.jpg');
                 background-size: auto 130%;
                 background-position: right top;
-            }
-            .banner-timbrado-branco::after {
-                width: 220px;
-                height: 52px;
             }
         }
 
@@ -1143,6 +1128,9 @@
             </div>
         </div>
     </section>
+
+    <!-- =========================================================
+         4. SEÇÃO DE ÁREAS DE ATUAÇÃO (CARTÕES INTERATIVOS)
     <section class="py-12 letterhead-section">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="banner-timbrado-branco rounded-3xl border-2 border-gold-500/50 shadow-editorial p-7 sm:p-10 lg:p-12 flex flex-col lg:flex-row items-center justify-between gap-8">
