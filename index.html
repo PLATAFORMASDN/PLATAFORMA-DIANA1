@@ -121,7 +121,7 @@
                 linear-gradient(90deg, rgba(255, 255, 255, 0.96) 0%, rgba(255, 255, 255, 0.88) 52%, rgba(255, 255, 255, 0.10) 100%),
                 url('FUNDO COM CONTATO BRANCO.jpeg'),
                 url('FUNDO COM CONTATO BRANCO.jpg');
-            background-size: auto 116%;
+            background-size: auto 130%;
             background-position: right top;
             background-repeat: no-repeat;
         }
@@ -142,24 +142,13 @@
                     linear-gradient(180deg, rgba(255, 255, 255, 0.92) 0%, rgba(255, 255, 255, 0.86) 65%, rgba(255, 255, 255, 0.92) 100%),
                     url('FUNDO COM CONTATO BRANCO.jpeg'),
                     url('FUNDO COM CONTATO BRANCO.jpg');
-                background-size: auto 118%;
-                background-position: right -18px top;
+                background-size: auto 130%;
+                background-position: right top;
             }
             .banner-timbrado-branco::after {
                 width: 220px;
                 height: 52px;
             }
-        }
-        .banner-timbrado-branco::after {
-            content: '';
-            position: absolute;
-            right: 0;
-            bottom: 0;
-            width: 340px;
-            height: 76px;
-            background: linear-gradient(135deg, rgba(255, 255, 255, 0) 0%, #FFFFFF 38%);
-            pointer-events: none;
-            z-index: 1;
         }
 
         /* Banner Escuro Institucional: FUNDO COM CONTATO BORDO */
@@ -1108,6 +1097,36 @@
             </div>
         </div>
     </section>
+    <section class="py-12 letterhead-section">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="banner-timbrado-branco rounded-3xl border-2 border-gold-500/50 shadow-editorial p-7 sm:p-10 lg:p-12 flex flex-col items-start justify-center gap-6">
+                <div class="relative z-10 max-w-2xl space-y-4">
+                    <div class="inline-flex items-center gap-2.5">
+                        <img 
+                            src="DS DOURADO.jpeg" 
+                            alt="Selo DS Dourado"
+                            class="w-9 h-9 rounded-xl object-cover border border-gold-600/40 shadow-xs"
+                            onerror="if (!this.dataset.triedJpg) { this.dataset.triedJpg = '1'; this.src = 'DS DOURADO.jpg'; } else { this.style.display = 'none'; }"
+                        >
+                        <span class="text-xs font-bold uppercase tracking-[0.22em] text-bordeaux-900">Consultoria Jurídica Especializada</span>
+                    </div>
+                    <h2 class="font-serif text-2xl sm:text-3xl font-bold text-coffee-900 leading-snug">
+                        Não deixe dúvidas sobre seu contrato de trabalho ou seu benefício no INSS sem resposta.
+                    </h2>
+                    <p class="text-sm sm:text-base text-coffee-800 leading-relaxed">
+                        Uma orientação preventiva ou a análise correta dos seus documentos pode evitar prejuízos financeiros e garantir o que é seu por direito.
+                    </p>
+                    <div class="pt-2">
+                        <a href="https://wa.me/5588996412213?text=Ol%C3%A1%2C%20Dra.%20Diana%20Saraiva!%20Gostaria%20de%20tirar%20uma%20d%C3%BAvida%20sobre%20meu%20caso." target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2.5 bg-bordeaux-900 hover:bg-bordeaux-800 text-white font-bold px-7 py-4 rounded-xl border border-gold-500/60 shadow-md transition-all text-sm w-full sm:w-auto">
+                            <i data-lucide="message-circle" class="w-4 h-4 text-emerald-400"></i>
+                            <span>Conversar Agora</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
 
     <!-- =========================================================
          9. RODAPÉ INSTITUCIONAL COM "FUNDO COM CONTATO BORDO"
