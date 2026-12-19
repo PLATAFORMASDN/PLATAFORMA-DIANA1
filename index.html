@@ -44,28 +44,28 @@
                         },
                         coffee: {
                             950: '#18110B',
-                            900: '#2A1F14', // Marrom Café Escuro Oficial
-                            800: '#3D2E1E',
-                            700: '#59442E',
-                        },
-                        linen: {
-                            50: '#FDFCFB',
-                            100: '#FAF8F5',
-                            200: '#F3EFEA',
-                            300: '#E5DDD2',
-                        }
-                    },
-                    fontFamily: {
-                        serif: ['"Playfair Display"', '"Cormorant Garamond"', 'Georgia', 'serif'],
-                        display: ['"Cormorant Garamond"', 'Georgia', 'serif'],
-                        sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
-                    },
-                    boxShadow: {
-                        'editorial': '0 24px 60px -15px rgba(42, 31, 20, 0.14)',
-                        'bordeaux': '0 24px 55px -12px rgba(59, 11, 20, 0.38)',
-                        'gold-glow': '0 12px 32px -6px rgba(176, 148, 100, 0.42)',
-                    }
-                }
+        /* Faixa Timbrada Clara de Apresentação: fundo contínuo limpo sem corte no DS */
+        .banner-timbrado-branco {
+            position: relative;
+            overflow: hidden;
+            background-color: #FFFFFF;
+            background-image: 
+                linear-gradient(90deg, rgba(255, 255, 255, 0.96) 0%, rgba(255, 255, 255, 0.90) 58%, rgba(255, 255, 255, 0.78) 100%),
+                url('FUNDO BRANCO COM DS.jpeg'),
+                url('FUNDO BRANCO COM DS.jpg');
+            background-size: 380px auto;
+            background-position: top center;
+            background-repeat: repeat;
+        }
+        @media (max-width: 767px) {
+            .banner-timbrado-branco {
+                background-image: 
+                    linear-gradient(180deg, rgba(255, 255, 255, 0.95) 0%, rgba(255, 255, 255, 0.90) 100%),
+                    url('FUNDO BRANCO COM DS.jpeg'),
+                    url('FUNDO BRANCO COM DS.jpg');
+                background-size: 320px auto;
+                background-position: top center;
+                background-repeat: repeat;
             }
         }
     </script>
@@ -420,12 +420,13 @@
     </section>
 
     <!-- =========================================================
-         3. FAIXA TIMBRADA DE DESTAQUE ("FUNDO COM CONTATO BRANCO")
+         3. FAIXA TIMBRADA DE DESTAQUE (DS COMPLETO E SEM CORTES)
          ========================================================= -->
     <section class="py-12 letterhead-section">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="banner-timbrado-branco rounded-3xl border-2 border-gold-500/50 shadow-editorial p-7 sm:p-10 lg:p-12 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-8">
-                <div class="relative z-10 max-w-2xl space-y-3">
+            <div class="banner-timbrado-branco rounded-3xl border-2 border-gold-500/50 shadow-editorial p-7 sm:p-10 lg:p-12 flex flex-col lg:flex-row items-center justify-between gap-8">
+                <!-- Coluna Esquerda: Texto + Botão Conversar Agora -->
+                <div class="relative z-10 max-w-2xl space-y-4 w-full text-left">
                     <div class="inline-flex items-center gap-2.5">
                         <img 
                             src="DS DOURADO.jpeg" 
@@ -441,13 +442,29 @@
                     <p class="text-sm sm:text-base text-coffee-800 leading-relaxed">
                         Uma orientação preventiva ou a análise correta dos seus documentos pode evitar prejuízos financeiros e garantir o que é seu por direito.
                     </p>
+                    <div class="pt-2">
+                        <a href="https://wa.me/5588996412213?text=Ol%C3%A1%2C%20Dra.%20Diana%20Saraiva!%20Gostaria%20de%20tirar%20uma%20d%C3%BAvida%20sobre%20meu%20caso." target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2.5 bg-bordeaux-900 hover:bg-bordeaux-800 text-white font-bold px-7 py-4 rounded-xl border border-gold-500/60 shadow-md transition-all text-sm w-full sm:w-auto">
+                            <svg viewBox="0 0 32 32" class="w-4 h-4 fill-current text-emerald-400 shrink-0" aria-hidden="true">
+                                <path d="M16.004 3.2c-7.06 0-12.8 5.74-12.8 12.8 0 2.256.59 4.458 1.71 6.398L3.1 28.8l6.58-1.726A12.74 12.74 0 0 0 16.004 28.8c7.06 0 12.8-5.74 12.8-12.8s-5.74-12.8-12.8-12.8zm0 23.438c-1.914 0-3.79-.514-5.426-1.486l-.39-.23-3.904 1.024 1.042-3.806-.254-.404a10.602 10.602 0 0 1-1.63-5.736c0-5.868 4.774-10.642 10.642-10.642 2.842 0 5.514 1.108 7.524 3.118a10.573 10.573 0 0 1 3.118 7.524c0 5.868-4.774 10.638-10.642 10.638zm5.838-7.972c-.32-.16-1.892-.934-2.186-1.04-.294-.106-.508-.16-.72.16-.214.32-.826 1.04-1.014 1.254-.186.214-.374.24-.694.08-.32-.16-1.35-.498-2.572-1.588-.95-.848-1.592-1.896-1.778-2.216-.186-.32-.02-.494.14-.654.144-.144.32-.374.48-.56.16-.186.214-.32.32-.534.106-.214.054-.4-.026-.56-.08-.16-.72-1.734-.986-2.374-.26-.624-.524-.54-.72-.55l-.614-.01c-.214 0-.56.08-.854.4-.294.32-1.12 1.094-1.12 2.668 0 1.574 1.146 3.094 1.306 3.308.16.214 2.256 3.444 5.466 4.83.764.33 1.36.526 1.824.674.766.244 1.464.21 2.016.126.616-.092 1.892-.774 2.158-1.52.266-.748.266-1.388.186-1.52-.08-.134-.294-.214-.614-.374z"/>
+                            </svg>
+                            <span>Conversar Agora</span>
+                        </a>
+                    </div>
                 </div>
 
-                <div class="relative z-10 flex flex-col sm:flex-row gap-3 w-full lg:w-auto shrink-0">
-                    <a href="https://wa.me/5588996412213?text=Ol%C3%A1%2C%20Dra.%20Diana%20Saraiva!%20Gostaria%20de%20tirar%20uma%20d%C3%BAvida%20sobre%20meu%20caso." target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2.5 bg-bordeaux-900 hover:bg-bordeaux-800 text-white font-bold px-6 py-4 rounded-xl border border-gold-500/60 shadow-md transition-all text-sm">
-                        <i data-lucide="message-circle" class="w-4 h-4 text-emerald-400"></i>
-                        <span>Conversar Agora</span>
-                    </a>
+                <!-- Coluna Direita: Monograma DS Completo, Inteiro e Sem Cortes -->
+                <div class="relative z-10 w-44 h-44 md:w-56 md:h-56 shrink-0 flex items-center justify-center p-2">
+                    <svg viewBox="0 0 140 140" class="w-full h-full object-contain drop-shadow-sm" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Monograma Oficial Diana Saraiva">
+                        <rect x="28" y="48" width="24" height="4.5" rx="1.5" fill="#B09464"/>
+                        <rect x="31.5" y="54.5" width="3.8" height="48" rx="1" fill="#B09464"/>
+                        <rect x="38.2" y="54.5" width="3.8" height="48" rx="1" fill="#B09464"/>
+                        <rect x="44.8" y="54.5" width="3.8" height="48" rx="1" fill="#B09464"/>
+                        <rect x="27" y="104.5" width="26" height="5" rx="2" fill="#B09464"/>
+                        <path d="M29 34 C29 42.5, 51 42.5, 51 34 Z" fill="#B09464"/>
+                        <path d="M89 34 C89 42.5, 111 42.5, 111 34 Z" fill="#B09464"/>
+                        <path d="M29 34 C29 17, 67 16, 80 40 C91 61, 83 107, 49 107" stroke="#B09464" stroke-width="7" stroke-linecap="round"/>
+                        <path d="M111 34 C111 17, 73 16, 63 39 C54 58, 108 65, 107 88 C106 106, 79 112, 63 103" stroke="#9E8050" stroke-width="6.5" stroke-linecap="round"/>
+                    </svg>
                 </div>
             </div>
         </div>
@@ -1126,6 +1143,54 @@
             </div>
         </div>
     </section>
+    <section class="py-12 letterhead-section">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="banner-timbrado-branco rounded-3xl border-2 border-gold-500/50 shadow-editorial p-7 sm:p-10 lg:p-12 flex flex-col lg:flex-row items-center justify-between gap-8">
+                <!-- Coluna Esquerda: Texto + Botão Conversar Agora -->
+                <div class="relative z-10 max-w-2xl space-y-4 w-full text-left">
+                    <div class="inline-flex items-center gap-2.5">
+                        <img 
+                            src="DS DOURADO.jpeg" 
+                            alt="Selo DS Dourado"
+                            class="w-9 h-9 rounded-xl object-cover border border-gold-600/40 shadow-xs"
+                            onerror="if (!this.dataset.triedJpg) { this.dataset.triedJpg = '1'; this.src = 'DS DOURADO.jpg'; } else { this.style.display = 'none'; }"
+                        >
+                        <span class="text-xs font-bold uppercase tracking-[0.22em] text-bordeaux-900">Consultoria Jurídica Especializada</span>
+                    </div>
+                    <h2 class="font-serif text-2xl sm:text-3xl font-bold text-coffee-900 leading-snug">
+                        Não deixe dúvidas sobre seu contrato de trabalho ou seu benefício no INSS sem resposta.
+                    </h2>
+                    <p class="text-sm sm:text-base text-coffee-800 leading-relaxed">
+                        Uma orientação preventiva ou a análise correta dos seus documentos pode evitar prejuízos financeiros e garantir o que é seu por direito.
+                    </p>
+                    <div class="pt-2">
+                        <a href="https://wa.me/5588996412213?text=Ol%C3%A1%2C%20Dra.%20Diana%20Saraiva!%20Gostaria%20de%20tirar%20uma%20d%C3%BAvida%20sobre%20meu%20caso." target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2.5 bg-bordeaux-900 hover:bg-bordeaux-800 text-white font-bold px-7 py-4 rounded-xl border border-gold-500/60 shadow-md transition-all text-sm w-full sm:w-auto">
+                            <svg viewBox="0 0 32 32" class="w-4 h-4 fill-current text-emerald-400 shrink-0" aria-hidden="true">
+                                <path d="M16.004 3.2c-7.06 0-12.8 5.74-12.8 12.8 0 2.256.59 4.458 1.71 6.398L3.1 28.8l6.58-1.726A12.74 12.74 0 0 0 16.004 28.8c7.06 0 12.8-5.74 12.8-12.8s-5.74-12.8-12.8-12.8zm0 23.438c-1.914 0-3.79-.514-5.426-1.486l-.39-.23-3.904 1.024 1.042-3.806-.254-.404a10.602 10.602 0 0 1-1.63-5.736c0-5.868 4.774-10.642 10.642-10.642 2.842 0 5.514 1.108 7.524 3.118a10.573 10.573 0 0 1 3.118 7.524c0 5.868-4.774 10.638-10.642 10.638zm5.838-7.972c-.32-.16-1.892-.934-2.186-1.04-.294-.106-.508-.16-.72.16-.214.32-.826 1.04-1.014 1.254-.186.214-.374.24-.694.08-.32-.16-1.35-.498-2.572-1.588-.95-.848-1.592-1.896-1.778-2.216-.186-.32-.02-.494.14-.654.144-.144.32-.374.48-.56.16-.186.214-.32.32-.534.106-.214.054-.4-.026-.56-.08-.16-.72-1.734-.986-2.374-.26-.624-.524-.54-.72-.55l-.614-.01c-.214 0-.56.08-.854.4-.294.32-1.12 1.094-1.12 2.668 0 1.574 1.146 3.094 1.306 3.308.16.214 2.256 3.444 5.466 4.83.764.33 1.36.526 1.824.674.766.244 1.464.21 2.016.126.616-.092 1.892-.774 2.158-1.52.266-.748.266-1.388.186-1.52-.08-.134-.294-.214-.614-.374z"/>
+                            </svg>
+                            <span>Conversar Agora</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Coluna Direita: Monograma DS Completo, Inteiro e Sem Cortes -->
+                <div class="relative z-10 w-44 h-44 md:w-56 md:h-56 shrink-0 flex items-center justify-center p-2">
+                    <svg viewBox="0 0 140 140" class="w-full h-full object-contain drop-shadow-sm" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Monograma Oficial Diana Saraiva">
+                        <rect x="28" y="48" width="24" height="4.5" rx="1.5" fill="#B09464"/>
+                        <rect x="31.5" y="54.5" width="3.8" height="48" rx="1" fill="#B09464"/>
+                        <rect x="38.2" y="54.5" width="3.8" height="48" rx="1" fill="#B09464"/>
+                        <rect x="44.8" y="54.5" width="3.8" height="48" rx="1" fill="#B09464"/>
+                        <rect x="27" y="104.5" width="26" height="5" rx="2" fill="#B09464"/>
+                        <path d="M29 34 C29 42.5, 51 42.5, 51 34 Z" fill="#B09464"/>
+                        <path d="M89 34 C89 42.5, 111 42.5, 111 34 Z" fill="#B09464"/>
+                        <path d="M29 34 C29 17, 67 16, 80 40 C91 61, 83 107, 49 107" stroke="#B09464" stroke-width="7" stroke-linecap="round"/>
+                        <path d="M111 34 C111 17, 73 16, 63 39 C54 58, 108 65, 107 88 C106 106, 79 112, 63 103" stroke="#9E8050" stroke-width="6.5" stroke-linecap="round"/>
+                    </svg>
+                </div>
+            </div>
+        </div>
+    </section>
+
 
 
     <!-- =========================================================
